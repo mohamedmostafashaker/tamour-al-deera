@@ -5,162 +5,354 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>تمور الديرة — متجر تمور سعودية فاخرة</title>
 <meta name="description" content="تمور سعودية فاخرة — سكري، عجوة، مجدول وأكثر. شحن سريع داخل المملكة مع دفع آمن عبر مدى وتابي.">
+<meta property="og:title" content="تمور الديرة — متجر تمور سعودية فاخرة">
+<meta property="og:description" content="تمور سعودية فاخرة من مزارع القصيم والمدينة — شحن سريع، دفع آمن، تقسيط بدون فوائد">
+<meta property="og:image" content="/static/og-tamour.jpg">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=Tajawal:wght@400;500;600;700&display=swap" rel="stylesheet">
-<!-- apex-tamour-theme.css: in production, link to external file.
-     For static preview, styles are inlined below. -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600&family=Tajawal:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* === BEGIN apex-tamour-theme.css (inline for preview) === */
-:root{--t-gold:#C8963E;--t-gold-hover:#B8862E;--t-gold-light:#E8C77B;--t-gold-muted:rgba(200,150,62,.12);--t-earth:#5C3D2E;--t-earth-light:#7A5A4A;--t-cream:#FDF8F0;--t-sand:#F5EDE0;--t-bg:#FFFFFF;--t-bg-card:#FFFFFF;--t-bg-elevated:#FAFAF8;--t-bg-overlay:rgba(26,22,18,.5);--t-text:#1C1917;--t-text-secondary:#57534E;--t-text-muted:#A8A29E;--t-text-inverse:#FAFAF9;--t-border:#E7E5E4;--t-border-strong:#D6D3D1;--t-success:#16A34A;--t-success-muted:rgba(22,163,74,.1);--t-badge-red:#DC2626;--t-badge-red-muted:rgba(220,38,38,.08);--t-info:#2563EB;--t-shadow-sm:0 1px 2px rgba(28,25,23,.06);--t-shadow-md:0 4px 12px rgba(28,25,23,.08);--t-shadow-lg:0 12px 32px rgba(28,25,23,.1);--t-shadow-focus:0 0 0 3px rgba(200,150,62,.25);--t-radius-xs:4px;--t-radius-sm:6px;--t-radius-md:10px;--t-radius-lg:14px;--t-radius-full:9999px;--t-sp-1:4px;--t-sp-2:8px;--t-sp-3:12px;--t-sp-4:16px;--t-sp-5:20px;--t-sp-6:24px;--t-sp-8:32px;--t-sp-10:40px;--t-sp-12:48px;--t-sp-16:64px;--t-font-display:'Noto Kufi Arabic',system-ui,sans-serif;--t-font-body:'Tajawal',system-ui,sans-serif;--t-text-xs:.75rem;--t-text-sm:.8125rem;--t-text-base:.875rem;--t-text-md:.9375rem;--t-text-lg:1.0625rem;--t-text-xl:1.25rem;--t-text-2xl:1.5rem;--t-text-3xl:2rem;--t-leading-tight:1.3;--t-leading-normal:1.6;--t-leading-loose:1.8;--t-ease:cubic-bezier(.4,0,.2,1);--t-dur-fast:120ms;--t-dur:200ms;--t-dur-slow:300ms;--t-container:1200px;color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--t-bg:#1C1917;--t-bg-card:#292524;--t-bg-elevated:#2E2A27;--t-bg-overlay:rgba(0,0,0,.6);--t-cream:#2E2A27;--t-sand:#352F2B;--t-text:#F5F5F4;--t-text-secondary:#D6D3D1;--t-text-muted:#78716C;--t-border:#3D3835;--t-border-strong:#524D49;--t-shadow-sm:0 1px 2px rgba(0,0,0,.2);--t-shadow-md:0 4px 12px rgba(0,0,0,.25);--t-shadow-lg:0 12px 32px rgba(0,0,0,.35);color-scheme:dark}}
-:root[data-theme="dark"]{--t-bg:#1C1917;--t-bg-card:#292524;--t-bg-elevated:#2E2A27;--t-bg-overlay:rgba(0,0,0,.6);--t-cream:#2E2A27;--t-sand:#352F2B;--t-text:#F5F5F4;--t-text-secondary:#D6D3D1;--t-text-muted:#78716C;--t-border:#3D3835;--t-border-strong:#524D49;--t-shadow-sm:0 1px 2px rgba(0,0,0,.2);--t-shadow-md:0 4px 12px rgba(0,0,0,.25);--t-shadow-lg:0 12px 32px rgba(0,0,0,.35);color-scheme:dark}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0s!important;transition-duration:0s!important}}
+/* ═══ DESIGN TOKENS (Astryx + Landing Page Skill B1-B4) ═══ */
+:root{
+  --t-gold:#C8963E;--t-gold-hover:#B8862E;--t-gold-light:#E8C77B;--t-gold-muted:rgba(200,150,62,.12);
+  --t-earth:#5C3D2E;--t-earth-light:#7A5A4A;
+  --t-cream:#FDF8F0;--t-sand:#F5EDE0;
+  --t-bg:#FFFFFF;--t-bg-card:#FFFFFF;--t-bg-elevated:#FAFAF8;--t-bg-overlay:rgba(26,22,18,.5);
+  --t-text:#1C1917;--t-text-secondary:#57534E;--t-text-muted:#A8A29E;--t-text-inverse:#FAFAF9;
+  --t-border:#E7E5E4;--t-border-strong:#D6D3D1;
+  --t-success:#16A34A;--t-success-muted:rgba(22,163,74,.1);
+  --t-badge-red:#DC2626;--t-badge-red-muted:rgba(220,38,38,.08);
+  --t-info:#2563EB;
+  /* B2 Spacing — only allowed tokens */
+  --t-sp-0:0;--t-sp-0_5:2px;--t-sp-1:4px;--t-sp-2:8px;--t-sp-3:12px;--t-sp-4:16px;--t-sp-6:24px;--t-sp-8:32px;--t-sp-10:40px;--t-sp-12:48px;--t-sp-16:64px;--t-sp-20:80px;--t-sp-24:96px;
+  /* Shadows */
+  --t-shadow-sm:0 1px 2px rgba(28,25,23,.06);--t-shadow-md:0 4px 12px rgba(28,25,23,.08);--t-shadow-lg:0 12px 32px rgba(28,25,23,.1);
+  --t-shadow-focus:0 0 0 3px rgba(200,150,62,.35);
+  /* B3 Corner radius — Tailwind values only */
+  --t-radius-xs:4px;--t-radius-sm:6px;--t-radius-md:8px;--t-radius-lg:12px;--t-radius-xl:16px;--t-radius-full:9999px;
+  /* B1 Typography */
+  --t-font-display:'Noto Kufi Arabic',system-ui,sans-serif;
+  --t-font-body:'Tajawal',system-ui,sans-serif;
+  /* B7 Motion — base curve */
+  --t-ease:cubic-bezier(0.22,1,0.36,1);--t-dur-fast:150ms;--t-dur:300ms;--t-dur-layout:500ms;--t-dur-reveal:700ms;
+  --t-container:1200px;
+  /* Hero text gradient (B5) — light mode */
+  --t-hero-grad-from:#000000;--t-hero-grad-to:#666666;
+  color-scheme:light
+}
+/* B4 Dark mode colors */
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --t-bg:#000000;--t-bg-card:#181818;--t-bg-elevated:#1F1F1F;--t-bg-overlay:rgba(0,0,0,.6);
+  --t-cream:#1F1F1F;--t-sand:#272727;
+  --t-text:#F5F5F4;--t-text-secondary:#D6D3D1;--t-text-muted:#78716C;
+  --t-border:#272727;--t-border-strong:#313131;
+  --t-shadow-sm:0 1px 2px rgba(0,0,0,.2);--t-shadow-md:0 4px 12px rgba(0,0,0,.25);--t-shadow-lg:0 12px 32px rgba(0,0,0,.35);
+  --t-hero-grad-from:#FFFFFF;--t-hero-grad-to:#9B9B9B;
+  color-scheme:dark
+}}
+:root[data-theme="dark"]{
+  --t-bg:#000000;--t-bg-card:#181818;--t-bg-elevated:#1F1F1F;--t-bg-overlay:rgba(0,0,0,.6);
+  --t-cream:#1F1F1F;--t-sand:#272727;
+  --t-text:#F5F5F4;--t-text-secondary:#D6D3D1;--t-text-muted:#78716C;
+  --t-border:#272727;--t-border-strong:#313131;
+  --t-shadow-sm:0 1px 2px rgba(0,0,0,.2);--t-shadow-md:0 4px 12px rgba(0,0,0,.25);--t-shadow-lg:0 12px 32px rgba(0,0,0,.35);
+  --t-hero-grad-from:#FFFFFF;--t-hero-grad-to:#9B9B9B;
+  color-scheme:dark
+}
+
+/* B7 Reduced motion */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0s!important;transition-duration:0s!important;scroll-behavior:auto!important}}
+
+/* ═══ RESET ═══ */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{font-size:16px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--t-font-body);background:var(--t-bg);color:var(--t-text);line-height:var(--t-leading-normal);min-height:100vh;-webkit-font-smoothing:antialiased}
-img,svg{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}a{color:inherit;text-decoration:none}
+body{font-family:var(--t-font-body);background:var(--t-bg);color:var(--t-text);line-height:1.6;min-height:100vh;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+
+/* ═══ B1 NAMED TEXT STYLES ═══ */
+.heading-1{font-family:var(--t-font-display);font-size:clamp(2rem,5vw,3rem);font-weight:600;line-height:1.2;text-wrap:balance}
+.heading-2{font-family:var(--t-font-display);font-size:clamp(1.5rem,3.5vw,2.25rem);font-weight:600;line-height:1.25;text-wrap:balance}
+.heading-3{font-family:var(--t-font-display);font-size:clamp(1.25rem,2.5vw,1.75rem);font-weight:600;line-height:1.3;text-wrap:balance}
+.heading-4{font-family:var(--t-font-display);font-size:1.25rem;font-weight:600;line-height:1.3}
+.heading-5{font-family:var(--t-font-display);font-size:1.125rem;font-weight:600;line-height:1.35}
+.heading-6{font-family:var(--t-font-display);font-size:1rem;font-weight:600;line-height:1.4}
+.title-1{font-size:1.125rem;font-weight:600;line-height:1.4}
+.body-1{font-size:1rem;line-height:1.6;text-wrap:pretty}
+.body-2{font-size:.9375rem;line-height:1.6;text-wrap:pretty}
+.body-3{font-size:.875rem;line-height:1.6;text-wrap:pretty}
+.caption-1{font-size:.8125rem;line-height:1.5}
+.caption-2{font-size:.75rem;line-height:1.5}
+.button-lg{font-size:1rem;font-weight:600;line-height:1}
+.button-md{font-size:.9375rem;font-weight:600;line-height:1}
+.button-sm{font-size:.8125rem;font-weight:600;line-height:1}
+
+/* ═══ UTILITY ═══ */
 .t-icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 .t-icon--sm{width:16px;height:16px}.t-icon--md{width:24px;height:24px}.t-icon--lg{width:32px;height:32px}.t-icon--xl{width:40px;height:40px}
-.t-container{max-width:var(--t-container);margin-inline:auto;padding-inline:var(--t-sp-5)}
+.t-container{max-width:var(--t-container);margin-inline:auto;padding-inline:var(--t-sp-4)}
 .t-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.t-top-bar{background:var(--t-earth);color:var(--t-text-inverse);text-align:center;padding:var(--t-sp-2) var(--t-sp-4);font-size:var(--t-text-sm);font-weight:500;display:flex;align-items:center;justify-content:center;gap:var(--t-sp-2)}
-.t-top-bar .t-icon{opacity:.8}
-.t-site-header{background:var(--t-bg);border-bottom:1px solid var(--t-border);position:sticky;top:0;z-index:100}
-.t-header-inner{max-width:var(--t-container);margin-inline:auto;padding:var(--t-sp-3) var(--t-sp-5);display:flex;align-items:center;gap:var(--t-sp-5)}
-.t-logo{font-family:var(--t-font-display);font-size:var(--t-text-2xl);font-weight:700;color:var(--t-earth);white-space:nowrap}
-.t-logo-sub{display:block;font-size:var(--t-text-xs);font-weight:400;color:var(--t-text-muted);letter-spacing:.08em;font-family:var(--t-font-body)}
-.t-search{flex:1;max-width:440px;position:relative}
-.t-search__input{width:100%;padding:var(--t-sp-3) var(--t-sp-12) var(--t-sp-3) var(--t-sp-4);border:1.5px solid var(--t-border);border-radius:var(--t-radius-full);font-family:var(--t-font-body);font-size:var(--t-text-base);background:var(--t-bg-elevated);color:var(--t-text);outline:none;transition:border-color var(--t-dur) var(--t-ease),box-shadow var(--t-dur) var(--t-ease)}
+/* B10 Skip-to-content visible on focus */
+.t-skip:focus{position:fixed;top:var(--t-sp-2);right:var(--t-sp-2);z-index:9999;width:auto;height:auto;padding:var(--t-sp-2) var(--t-sp-4);clip:auto;background:var(--t-gold);color:#fff;border-radius:var(--t-radius-sm);font-weight:600;font-size:.875rem;box-shadow:var(--t-shadow-md)}
+/* B9 Loading skeleton */
+.t-skeleton{background:linear-gradient(90deg,var(--t-sand) 25%,var(--t-bg-elevated) 50%,var(--t-sand) 75%);background-size:200% 100%;animation:t-shimmer 1.5s infinite;border-radius:var(--t-radius-sm);min-height:1em}
+@keyframes t-shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+/* B7 Scroll reveal base */
+.t-reveal{opacity:0;transform:translateY(32px);transition:opacity var(--t-dur-reveal) var(--t-ease),transform var(--t-dur-reveal) var(--t-ease)}
+.t-reveal.is-visible{opacity:1;transform:translateY(0)}
+
+/* ═══ TOP BAR ═══ */
+.t-top-bar{background:var(--t-earth);color:var(--t-text-inverse);text-align:center;padding:var(--t-sp-2) var(--t-sp-4);font-size:.8125rem;font-weight:500;display:flex;align-items:center;justify-content:center;gap:var(--t-sp-2)}
+
+/* ═══ FLOATING NAV (B7) ═══ */
+.t-site-header{background:rgba(255,255,255,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--t-border);position:fixed;top:0;right:0;left:0;z-index:100;transition:transform var(--t-dur-layout) var(--t-ease)}
+.t-site-header.is-hidden{transform:translateY(-100%)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .t-site-header{background:rgba(0,0,0,.8)}}
+:root[data-theme="dark"] .t-site-header{background:rgba(0,0,0,.8)}
+.t-header-spacer{height:60px}
+.t-header-inner{max-width:var(--t-container);margin-inline:auto;padding:var(--t-sp-3) var(--t-sp-4);display:flex;align-items:center;gap:var(--t-sp-4)}
+.t-logo{font-family:var(--t-font-display);font-size:1.5rem;font-weight:600;color:var(--t-earth);white-space:nowrap}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .t-logo{color:var(--t-gold-light)}}
+:root[data-theme="dark"] .t-logo{color:var(--t-gold-light)}
+.t-logo-sub{display:block;font-size:.75rem;font-weight:400;color:var(--t-text-muted);letter-spacing:.08em;font-family:var(--t-font-body)}
+.t-search{flex:1;max-width:420px;position:relative}
+.t-search__input{width:100%;padding:var(--t-sp-2) var(--t-sp-12) var(--t-sp-2) var(--t-sp-4);border:1.5px solid var(--t-border);border-radius:var(--t-radius-full);font-family:var(--t-font-body);font-size:.875rem;background:var(--t-bg-elevated);color:var(--t-text);outline:none;transition:border-color var(--t-dur) var(--t-ease),box-shadow var(--t-dur) var(--t-ease)}
 .t-search__input:focus{border-color:var(--t-gold);box-shadow:var(--t-shadow-focus)}
 .t-search__input::placeholder{color:var(--t-text-muted)}
 .t-search__icon{position:absolute;left:var(--t-sp-4);top:50%;transform:translateY(-50%);color:var(--t-text-muted);pointer-events:none}
 .t-header-actions{display:flex;align-items:center;gap:var(--t-sp-1);margin-right:auto}
 .t-header-btn{position:relative;background:none;border:none;color:var(--t-text);padding:var(--t-sp-2);border-radius:var(--t-radius-sm);display:flex;align-items:center;justify-content:center;transition:background var(--t-dur) var(--t-ease)}
-.t-header-btn:hover{background:var(--t-sand)}.t-header-btn:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
-.t-badge-count{position:absolute;top:0;left:0;min-width:18px;height:18px;padding:0 4px;background:var(--t-badge-red);color:#fff;font-size:10px;font-weight:700;line-height:18px;text-align:center;border-radius:var(--t-radius-full)}
-.t-cart-btn{background:var(--t-gold);color:#fff;border:none;border-radius:var(--t-radius-sm);padding:var(--t-sp-2) var(--t-sp-4);font-size:var(--t-text-base);font-weight:600;display:flex;align-items:center;gap:var(--t-sp-2);transition:background var(--t-dur) var(--t-ease)}
-.t-cart-btn:hover{background:var(--t-gold-hover)}.t-cart-btn:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-header-btn:hover{background:var(--t-sand)}
+.t-header-btn:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-header-btn:active{transform:scale(.98)}
+.t-badge-count{position:absolute;top:0;left:0;min-width:18px;height:18px;padding:0 4px;background:var(--t-badge-red);color:#fff;font-size:10px;font-weight:600;line-height:18px;text-align:center;border-radius:var(--t-radius-full)}
+.t-cart-btn{background:var(--t-gold);color:#fff;border:none;border-radius:var(--t-radius-sm);padding:var(--t-sp-2) var(--t-sp-4);font-size:.875rem;font-weight:600;display:flex;align-items:center;gap:var(--t-sp-2);transition:background var(--t-dur) var(--t-ease)}
+.t-cart-btn:hover{background:var(--t-gold-hover)}
+.t-cart-btn:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-cart-btn:active{transform:scale(.98)}
+
+/* ═══ NAV BAR ═══ */
 .t-site-nav{background:var(--t-bg);border-bottom:1px solid var(--t-border);overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .t-site-nav::-webkit-scrollbar{display:none}
-.t-nav-inner{max-width:var(--t-container);margin-inline:auto;padding-inline:var(--t-sp-5);display:flex;gap:0}
-.t-nav-link{padding:var(--t-sp-3) var(--t-sp-5);font-size:var(--t-text-base);font-weight:500;color:var(--t-text-secondary);white-space:nowrap;border-bottom:2px solid transparent;transition:color var(--t-dur) var(--t-ease),border-color var(--t-dur) var(--t-ease)}
+.t-nav-inner{max-width:var(--t-container);margin-inline:auto;padding-inline:var(--t-sp-4);display:flex;gap:0}
+.t-nav-link{padding:var(--t-sp-3) var(--t-sp-4);font-size:.875rem;font-weight:500;color:var(--t-text-secondary);white-space:nowrap;border-bottom:2px solid transparent;transition:color var(--t-dur) var(--t-ease),border-color var(--t-dur) var(--t-ease)}
 .t-nav-link:hover,.t-nav-link[aria-current="page"]{color:var(--t-earth);border-bottom-color:var(--t-gold)}
-.t-hero{background:var(--t-earth);color:var(--t-text-inverse);padding:var(--t-sp-16) var(--t-sp-5);text-align:center;position:relative;overflow:hidden}
-.t-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 30% 50%,rgba(200,150,62,.15) 0%,transparent 70%)}
+.t-nav-link:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+
+/* ═══ HERO (B5) ═══ */
+.t-hero{background:var(--t-earth);color:var(--t-text-inverse);padding:var(--t-sp-24) var(--t-sp-4) var(--t-sp-16);text-align:center;position:relative;overflow:hidden}
+/* B4: NO background gradients — flat color only */
 .t-hero__inner{max-width:680px;margin-inline:auto;position:relative;z-index:1}
-.t-hero__title{font-family:var(--t-font-display);font-size:clamp(1.75rem,4.5vw,var(--t-text-3xl));font-weight:800;line-height:var(--t-leading-tight);margin-bottom:var(--t-sp-3)}
-.t-hero__desc{font-size:var(--t-text-lg);opacity:.88;line-height:var(--t-leading-loose);margin-bottom:var(--t-sp-8)}
-.t-hero__cta{display:inline-flex;align-items:center;gap:var(--t-sp-2);background:var(--t-gold);color:#fff;padding:var(--t-sp-3) var(--t-sp-8);border-radius:var(--t-radius-full);font-size:var(--t-text-md);font-weight:600;border:none;transition:background var(--t-dur) var(--t-ease),transform var(--t-dur-fast) var(--t-ease)}
+/* B5: text gradient on heading */
+.t-hero__title{font-family:var(--t-font-display);font-size:clamp(1.75rem,4.5vw,3rem);font-weight:600;line-height:1.2;margin-bottom:var(--t-sp-3);background:linear-gradient(180deg,var(--t-hero-grad-from),var(--t-hero-grad-to));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-wrap:balance}
+.t-hero__desc{font-size:1.0625rem;opacity:.88;line-height:1.8;margin-bottom:var(--t-sp-8);text-wrap:pretty}
+.t-hero__cta{display:inline-flex;align-items:center;gap:var(--t-sp-2);background:var(--t-gold);color:#fff;padding:var(--t-sp-2) var(--t-sp-8);border-radius:var(--t-radius-full);font-size:1rem;font-weight:600;border:none;transition:background var(--t-dur) var(--t-ease),transform var(--t-dur-fast) var(--t-ease)}
 .t-hero__cta:hover{background:var(--t-gold-hover);transform:translateY(-1px)}
+.t-hero__cta:active{transform:scale(.98)}
+.t-hero__cta:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
 .t-hero__badges{display:flex;justify-content:center;gap:var(--t-sp-8);margin-top:var(--t-sp-8);flex-wrap:wrap}
-.t-hero__badge{display:flex;align-items:center;gap:var(--t-sp-2);font-size:var(--t-text-sm);opacity:.85}
-.t-section-title{font-family:var(--t-font-display);font-size:var(--t-text-xl);font-weight:700;color:var(--t-text);margin-bottom:var(--t-sp-6)}
-.t-categories{padding:var(--t-sp-12) 0}
+.t-hero__badge{display:flex;align-items:center;gap:var(--t-sp-2);font-size:.8125rem;opacity:.85}
+
+/* ═══ SECTIONS ═══ */
+.t-section{padding:var(--t-sp-16) 0}
+.t-section--alt{background:var(--t-cream)}
+.t-section-title{font-family:var(--t-font-display);font-size:clamp(1.25rem,2.5vw,1.75rem);font-weight:600;color:var(--t-text);margin-bottom:var(--t-sp-3);text-wrap:balance}
+.t-section-subtitle{font-size:.9375rem;color:var(--t-text-secondary);margin-bottom:var(--t-sp-8);max-width:560px;text-wrap:pretty}
+.t-section-center{text-align:center}
+.t-section-center .t-section-subtitle{margin-inline:auto}
+
+/* ═══ CATEGORIES GRID ═══ */
 .t-cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--t-sp-4)}
 .t-cat-card{background:var(--t-bg-card);border:1.5px solid var(--t-border);border-radius:var(--t-radius-md);padding:var(--t-sp-6) var(--t-sp-4);text-align:center;transition:border-color var(--t-dur) var(--t-ease),box-shadow var(--t-dur) var(--t-ease)}
 .t-cat-card:hover{border-color:var(--t-gold);box-shadow:var(--t-shadow-md)}
+.t-cat-card:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-cat-card:active{transform:scale(.98)}
 .t-cat-card__icon{width:44px;height:44px;margin:0 auto var(--t-sp-3);background:var(--t-gold-muted);color:var(--t-gold);border-radius:var(--t-radius-md);display:flex;align-items:center;justify-content:center}
-.t-cat-card__name{font-weight:600;font-size:var(--t-text-base)}
-.t-cat-card__count{font-size:var(--t-text-xs);color:var(--t-text-muted);margin-top:var(--t-sp-1)}
-.t-products{padding-bottom:var(--t-sp-12)}
-.t-prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--t-sp-5)}
+.t-cat-card__name{font-weight:600;font-size:.875rem}
+.t-cat-card__count{font-size:.75rem;color:var(--t-text-muted);margin-top:var(--t-sp-1)}
+
+/* ═══ PRODUCTS GRID ═══ */
+.t-prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--t-sp-4)}
 .t-prod-card{background:var(--t-bg-card);border:1px solid var(--t-border);border-radius:var(--t-radius-md);overflow:hidden;transition:box-shadow var(--t-dur) var(--t-ease),transform var(--t-dur) var(--t-ease)}
 .t-prod-card:hover{box-shadow:var(--t-shadow-md);transform:translateY(-2px)}
 .t-prod-card__media{aspect-ratio:1;background:var(--t-sand);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
 .t-prod-card__media .t-icon{color:var(--t-earth-light)}
-.t-pill{position:absolute;top:var(--t-sp-3);right:var(--t-sp-3);padding:var(--t-sp-1) var(--t-sp-3);border-radius:var(--t-radius-full);font-size:11px;font-weight:700;letter-spacing:.02em;line-height:1.4}
+.t-pill{position:absolute;top:var(--t-sp-3);right:var(--t-sp-3);padding:var(--t-sp-1) var(--t-sp-3);border-radius:var(--t-radius-full);font-size:11px;font-weight:600;letter-spacing:.02em;line-height:1.4}
 .t-pill--hot{background:var(--t-badge-red);color:#fff}.t-pill--new{background:var(--t-success);color:#fff}.t-pill--sale{background:var(--t-gold);color:#fff}
 .t-prod-card__body{padding:var(--t-sp-4)}
-.t-prod-card__rating{display:flex;align-items:center;gap:var(--t-sp-1);font-size:var(--t-text-xs);color:var(--t-text-muted);margin-bottom:var(--t-sp-2)}
+.t-prod-card__rating{display:flex;align-items:center;gap:var(--t-sp-1);font-size:.75rem;color:var(--t-text-muted);margin-bottom:var(--t-sp-2)}
 .t-stars{color:var(--t-gold);letter-spacing:.5px}
-.t-prod-card__name{font-weight:600;font-size:var(--t-text-md);margin-bottom:var(--t-sp-1);line-height:var(--t-leading-tight)}
-.t-prod-card__desc{font-size:var(--t-text-sm);color:var(--t-text-muted);line-height:var(--t-leading-normal);margin-bottom:var(--t-sp-3);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.t-prod-card__name{font-weight:600;font-size:.9375rem;margin-bottom:var(--t-sp-1);line-height:1.3}
+.t-prod-card__desc{font-size:.8125rem;color:var(--t-text-muted);line-height:1.6;margin-bottom:var(--t-sp-3);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .t-prod-card__price-row{display:flex;align-items:center;justify-content:space-between}
-.t-price{font-family:var(--t-font-display);font-weight:700;font-size:var(--t-text-lg);color:var(--t-earth);font-variant-numeric:tabular-nums}
-.t-price__old{font-size:var(--t-text-xs);color:var(--t-text-muted);text-decoration:line-through;font-weight:400;margin-right:var(--t-sp-2)}
-.t-price__currency{font-size:var(--t-text-sm);font-weight:500}
+.t-price{font-family:var(--t-font-display);font-weight:600;font-size:1.0625rem;color:var(--t-earth);font-variant-numeric:tabular-nums}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .t-price{color:var(--t-gold-light)}}
+:root[data-theme="dark"] .t-price{color:var(--t-gold-light)}
+.t-price__old{font-size:.75rem;color:var(--t-text-muted);text-decoration:line-through;font-weight:400;margin-right:var(--t-sp-2)}
+.t-price__currency{font-size:.8125rem;font-weight:500}
 .t-add-btn{width:36px;height:36px;border-radius:var(--t-radius-full);background:var(--t-gold);color:#fff;border:none;display:flex;align-items:center;justify-content:center;transition:background var(--t-dur) var(--t-ease)}
-.t-add-btn:hover{background:var(--t-gold-hover)}.t-add-btn:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-add-btn:hover{background:var(--t-gold-hover)}
+.t-add-btn:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-add-btn:active{transform:scale(.98)}
 .t-add-btn[data-added]{background:var(--t-success)}
-.t-prod-card__bnpl{font-size:var(--t-text-xs);color:var(--t-text-muted);margin-top:var(--t-sp-3);padding-top:var(--t-sp-3);border-top:1px solid var(--t-border)}
+.t-prod-card__bnpl{font-size:.75rem;color:var(--t-text-muted);margin-top:var(--t-sp-3);padding-top:var(--t-sp-3);border-top:1px solid var(--t-border)}
 .t-prod-card__bnpl strong{color:var(--t-success);font-weight:600}
-.t-features{background:var(--t-cream);padding:var(--t-sp-10) 0}
+
+/* ═══ PROBLEM → SOLUTION (A2) ═══ */
+.t-problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--t-sp-8);align-items:start}
+.t-problem-col h3{font-family:var(--t-font-display);font-size:1.125rem;font-weight:600;margin-bottom:var(--t-sp-4);display:flex;align-items:center;gap:var(--t-sp-2)}
+.t-problem-list{list-style:none;display:flex;flex-direction:column;gap:var(--t-sp-3)}
+.t-problem-list li{display:flex;gap:var(--t-sp-3);align-items:flex-start;font-size:.9375rem;line-height:1.6}
+.t-problem-list li .t-icon{flex-shrink:0;margin-top:3px}
+.t-problem-list--bad .t-icon{color:var(--t-badge-red)}.t-problem-list--good .t-icon{color:var(--t-success)}
+@media(max-width:640px){.t-problem-grid{grid-template-columns:1fr;gap:var(--t-sp-6)}}
+
+/* ═══ HOW IT WORKS (A2 — 3 steps) ═══ */
+.t-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--t-sp-6);text-align:center;counter-reset:step}
+.t-step{counter-increment:step;position:relative;padding:var(--t-sp-6) var(--t-sp-4)}
+.t-step::before{content:counter(step);display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin:0 auto var(--t-sp-3);background:var(--t-gold);color:#fff;border-radius:var(--t-radius-full);font-family:var(--t-font-display);font-size:1.25rem;font-weight:600}
+.t-step__title{font-family:var(--t-font-display);font-weight:600;font-size:1rem;margin-bottom:var(--t-sp-2)}
+.t-step__desc{font-size:.875rem;color:var(--t-text-secondary);line-height:1.6}
+@media(max-width:640px){.t-steps{grid-template-columns:1fr;gap:var(--t-sp-4)}}
+
+/* ═══ FEATURES STRIP ═══ */
 .t-features__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--t-sp-6);text-align:center}
 .t-feat{display:flex;flex-direction:column;align-items:center;gap:var(--t-sp-2)}
 .t-feat__icon{width:48px;height:48px;background:var(--t-gold);color:#fff;border-radius:var(--t-radius-full);display:flex;align-items:center;justify-content:center}
-.t-feat__label{font-weight:600;font-size:var(--t-text-base)}.t-feat__sub{font-size:var(--t-text-xs);color:var(--t-text-muted)}
-.t-payment{padding:var(--t-sp-12) 0;text-align:center}
-.t-pay-methods{display:flex;justify-content:center;gap:var(--t-sp-4);flex-wrap:wrap;margin-top:var(--t-sp-5)}
-.t-pay-chip{background:var(--t-bg-card);border:1.5px solid var(--t-border);border-radius:var(--t-radius-sm);padding:var(--t-sp-3) var(--t-sp-5);display:flex;align-items:center;gap:var(--t-sp-2);font-size:var(--t-text-base);font-weight:500}
-.t-bnpl-banner{margin-top:var(--t-sp-5);background:var(--t-success);color:#fff;padding:var(--t-sp-3) var(--t-sp-6);border-radius:var(--t-radius-md);font-size:var(--t-text-base);font-weight:500;display:inline-flex;align-items:center;gap:var(--t-sp-2)}
-.t-testimonials{background:var(--t-cream);padding:var(--t-sp-12) 0}
-.t-test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--t-sp-5);margin-top:var(--t-sp-6)}
+.t-feat__label{font-weight:600;font-size:.875rem}
+.t-feat__sub{font-size:.75rem;color:var(--t-text-muted)}
+
+/* ═══ PAYMENT ═══ */
+.t-pay-methods{display:flex;justify-content:center;gap:var(--t-sp-4);flex-wrap:wrap;margin-top:var(--t-sp-4)}
+.t-pay-chip{background:var(--t-bg-card);border:1.5px solid var(--t-border);border-radius:var(--t-radius-sm);padding:var(--t-sp-2) var(--t-sp-4);display:flex;align-items:center;gap:var(--t-sp-2);font-size:.875rem;font-weight:500}
+.t-bnpl-banner{margin-top:var(--t-sp-4);background:var(--t-success);color:#fff;padding:var(--t-sp-3) var(--t-sp-6);border-radius:var(--t-radius-md);font-size:.875rem;font-weight:500;display:inline-flex;align-items:center;gap:var(--t-sp-2)}
+
+/* ═══ B11 TAGLINE REVEAL ═══ */
+.t-tagline{padding:var(--t-sp-24) var(--t-sp-4);text-align:center;background:var(--t-bg)}
+.t-tagline__text{font-family:var(--t-font-display);font-size:clamp(1.75rem,4vw,2.75rem);font-weight:600;line-height:1.4;max-width:800px;margin-inline:auto}
+.t-tagline__word{display:inline-block;opacity:.25;transition:opacity var(--t-dur-layout) var(--t-ease)}
+.t-tagline__word.is-active{opacity:1}
+
+/* ═══ TESTIMONIALS ═══ */
+.t-test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--t-sp-4);margin-top:var(--t-sp-6)}
 .t-test-card{background:var(--t-bg-card);border:1px solid var(--t-border);border-radius:var(--t-radius-md);padding:var(--t-sp-6)}
-.t-test-card__stars{color:var(--t-gold);font-size:var(--t-text-sm);margin-bottom:var(--t-sp-3);letter-spacing:1px}
-.t-test-card__text{font-size:var(--t-text-base);color:var(--t-text-secondary);line-height:var(--t-leading-loose);margin-bottom:var(--t-sp-4)}
-.t-test-card__author{font-weight:600;font-size:var(--t-text-sm)}.t-test-card__loc{font-size:var(--t-text-xs);color:var(--t-text-muted)}
-.t-footer{background:var(--t-earth);color:rgba(255,255,255,.85);padding:var(--t-sp-12) var(--t-sp-5) var(--t-sp-6)}
+.t-test-card__stars{color:var(--t-gold);font-size:.8125rem;margin-bottom:var(--t-sp-3);letter-spacing:1px}
+.t-test-card__text{font-size:.875rem;color:var(--t-text-secondary);line-height:1.8;margin-bottom:var(--t-sp-4)}
+.t-test-card__author{font-weight:600;font-size:.8125rem}
+.t-test-card__loc{font-size:.75rem;color:var(--t-text-muted)}
+
+/* ═══ FAQ ACCORDION (A2) ═══ */
+.t-faq-list{max-width:720px;margin-inline:auto;display:flex;flex-direction:column;gap:var(--t-sp-2)}
+.t-faq{border:1px solid var(--t-border);border-radius:var(--t-radius-md);overflow:hidden}
+.t-faq__q{width:100%;background:none;border:none;padding:var(--t-sp-4);display:flex;justify-content:space-between;align-items:center;gap:var(--t-sp-4);font-family:var(--t-font-body);font-size:.9375rem;font-weight:600;color:var(--t-text);text-align:right;cursor:pointer;transition:background var(--t-dur) var(--t-ease)}
+.t-faq__q:hover{background:var(--t-bg-elevated)}
+.t-faq__q:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-faq__icon{width:20px;height:20px;flex-shrink:0;transition:transform var(--t-dur-layout) var(--t-ease)}
+.t-faq[open] .t-faq__icon{transform:rotate(45deg)}
+.t-faq__a{padding:0 var(--t-sp-4) var(--t-sp-4);font-size:.875rem;color:var(--t-text-secondary);line-height:1.8;display:none}
+.t-faq[open] .t-faq__a{display:block}
+
+/* ═══ RISK REVERSAL (A2) ═══ */
+.t-guarantee{max-width:600px;margin-inline:auto;text-align:center;padding:var(--t-sp-8);background:var(--t-bg-card);border:1.5px solid var(--t-gold-muted);border-radius:var(--t-radius-lg)}
+.t-guarantee__icon{width:48px;height:48px;margin:0 auto var(--t-sp-4);color:var(--t-gold)}
+.t-guarantee__title{font-family:var(--t-font-display);font-size:1.25rem;font-weight:600;margin-bottom:var(--t-sp-2)}
+.t-guarantee__desc{font-size:.875rem;color:var(--t-text-secondary);line-height:1.8}
+
+/* ═══ FINAL CTA (A2) ═══ */
+.t-final-cta{text-align:center}
+.t-final-cta__title{font-family:var(--t-font-display);font-size:clamp(1.25rem,3vw,1.75rem);font-weight:600;margin-bottom:var(--t-sp-3);text-wrap:balance}
+.t-final-cta__desc{font-size:.9375rem;color:var(--t-text-secondary);margin-bottom:var(--t-sp-6);text-wrap:pretty}
+
+/* ═══ FOOTER ═══ */
+.t-footer{background:var(--t-earth);color:rgba(255,255,255,.85);padding:var(--t-sp-12) var(--t-sp-4) var(--t-sp-6)}
 .t-footer__grid{max-width:var(--t-container);margin-inline:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--t-sp-8)}
-.t-footer h4{font-family:var(--t-font-display);font-size:var(--t-text-md);color:var(--t-gold-light);margin-bottom:var(--t-sp-4)}
-.t-footer a{color:rgba(255,255,255,.7);font-size:var(--t-text-sm);display:flex;align-items:center;gap:var(--t-sp-2);margin-bottom:var(--t-sp-2);transition:color var(--t-dur) var(--t-ease)}
+.t-footer h4{font-family:var(--t-font-display);font-size:.9375rem;color:var(--t-gold-light);margin-bottom:var(--t-sp-4)}
+.t-footer a{color:rgba(255,255,255,.7);font-size:.8125rem;display:flex;align-items:center;gap:var(--t-sp-2);margin-bottom:var(--t-sp-2);transition:color var(--t-dur) var(--t-ease)}
 .t-footer a:hover{color:var(--t-gold-light)}
-.t-footer__about{font-size:var(--t-text-sm);line-height:var(--t-leading-loose);opacity:.7;margin-bottom:var(--t-sp-4)}
-.t-footer__legal{font-size:var(--t-text-sm);margin-top:var(--t-sp-2);display:flex;align-items:center;gap:var(--t-sp-2)}
-.t-footer__bottom{max-width:var(--t-container);margin:var(--t-sp-8) auto 0;padding-top:var(--t-sp-5);border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--t-sp-3);font-size:var(--t-text-xs);color:rgba(255,255,255,.45)}
+.t-footer a:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-footer__about{font-size:.8125rem;line-height:1.8;opacity:.7;margin-bottom:var(--t-sp-4)}
+.t-footer__legal{font-size:.8125rem;margin-top:var(--t-sp-2);display:flex;align-items:center;gap:var(--t-sp-2)}
+.t-footer__bottom{max-width:var(--t-container);margin:var(--t-sp-8) auto 0;padding-top:var(--t-sp-4);border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--t-sp-3);font-size:.75rem;color:rgba(255,255,255,.45)}
 .t-newsletter-row{display:flex;gap:var(--t-sp-2)}
-.t-newsletter-row input{flex:1;padding:var(--t-sp-3) var(--t-sp-4);border-radius:var(--t-radius-sm);border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;font-family:var(--t-font-body);font-size:var(--t-text-sm);outline:none}
+.t-newsletter-row input{flex:1;padding:var(--t-sp-2) var(--t-sp-4);border-radius:var(--t-radius-sm);border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;font-family:var(--t-font-body);font-size:.8125rem;outline:none}
 .t-newsletter-row input::placeholder{color:rgba(255,255,255,.4)}
-.t-newsletter-row input:focus{border-color:var(--t-gold)}
-.t-newsletter-row button{background:var(--t-gold);color:#fff;border:none;padding:var(--t-sp-3) var(--t-sp-5);border-radius:var(--t-radius-sm);font-weight:600;font-size:var(--t-text-sm);transition:background var(--t-dur) var(--t-ease)}
+.t-newsletter-row input:focus{border-color:var(--t-gold);box-shadow:var(--t-shadow-focus)}
+.t-newsletter-row button{background:var(--t-gold);color:#fff;border:none;padding:var(--t-sp-2) var(--t-sp-4);border-radius:var(--t-radius-sm);font-weight:600;font-size:.8125rem;transition:background var(--t-dur) var(--t-ease)}
 .t-newsletter-row button:hover{background:var(--t-gold-hover)}
+.t-newsletter-row button:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+
+/* ═══ FABs + CHAT + DRAWER ═══ */
 .t-fab-stack{position:fixed;bottom:var(--t-sp-6);left:var(--t-sp-6);z-index:200;display:flex;flex-direction:column-reverse;gap:var(--t-sp-3)}
 .t-fab{width:52px;height:52px;border-radius:var(--t-radius-full);border:none;display:flex;align-items:center;justify-content:center;box-shadow:var(--t-shadow-lg);transition:transform var(--t-dur) var(--t-ease)}
-.t-fab:hover{transform:scale(1.06)}.t-fab--ai{background:var(--t-gold);color:#fff}.t-fab--wa{background:#25D366;color:#fff}
+.t-fab:hover{transform:scale(1.06)}
+.t-fab:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-fab--ai{background:var(--t-gold);color:#fff}.t-fab--wa{background:#25D366;color:#fff}
 .t-chat{display:none;position:absolute;bottom:62px;left:0;width:360px;max-height:480px;background:var(--t-bg-card);border:1px solid var(--t-border);border-radius:var(--t-radius-lg);box-shadow:var(--t-shadow-lg);overflow:hidden;flex-direction:column}
 .t-chat[open]{display:flex}
-.t-chat__header{background:var(--t-gold);color:#fff;padding:var(--t-sp-4) var(--t-sp-5);font-weight:600;font-size:var(--t-text-base);display:flex;align-items:center;gap:var(--t-sp-2)}
+.t-chat__header{background:var(--t-gold);color:#fff;padding:var(--t-sp-4);font-weight:600;font-size:.875rem;display:flex;align-items:center;gap:var(--t-sp-2)}
 .t-chat__status-dot{width:8px;height:8px;background:#4ADE80;border-radius:var(--t-radius-full)}
 .t-chat__body{flex:1;padding:var(--t-sp-4);overflow-y:auto;min-height:240px}
 .t-chat-msg{margin-bottom:var(--t-sp-3);display:flex;gap:var(--t-sp-2)}
-.t-chat-msg--bot .t-chat-msg__bubble{background:var(--t-cream);border-radius:2px var(--t-radius-sm) var(--t-radius-sm) var(--t-radius-sm);padding:var(--t-sp-3) var(--t-sp-4);font-size:var(--t-text-sm);line-height:var(--t-leading-normal);max-width:85%}
-.t-chat-msg--user{flex-direction:row-reverse}.t-chat-msg--user .t-chat-msg__bubble{background:var(--t-gold);color:#fff;border-radius:var(--t-radius-sm) 2px var(--t-radius-sm) var(--t-radius-sm);padding:var(--t-sp-3) var(--t-sp-4);font-size:var(--t-text-sm);line-height:var(--t-leading-normal);max-width:85%}
+.t-chat-msg--bot .t-chat-msg__bubble{background:var(--t-cream);border-radius:2px var(--t-radius-sm) var(--t-radius-sm) var(--t-radius-sm);padding:var(--t-sp-3) var(--t-sp-4);font-size:.8125rem;line-height:1.6;max-width:85%}
+.t-chat-msg--user{flex-direction:row-reverse}.t-chat-msg--user .t-chat-msg__bubble{background:var(--t-gold);color:#fff;border-radius:var(--t-radius-sm) 2px var(--t-radius-sm) var(--t-radius-sm);padding:var(--t-sp-3) var(--t-sp-4);font-size:.8125rem;line-height:1.6;max-width:85%}
 .t-chat__input-row{padding:var(--t-sp-3);border-top:1px solid var(--t-border);display:flex;gap:var(--t-sp-2)}
-.t-chat__input{flex:1;padding:var(--t-sp-3) var(--t-sp-4);border:1.5px solid var(--t-border);border-radius:var(--t-radius-full);font-family:var(--t-font-body);font-size:var(--t-text-sm);background:var(--t-bg);color:var(--t-text);outline:none}
-.t-chat__input:focus{border-color:var(--t-gold)}
+.t-chat__input{flex:1;padding:var(--t-sp-2) var(--t-sp-4);border:1.5px solid var(--t-border);border-radius:var(--t-radius-full);font-family:var(--t-font-body);font-size:.8125rem;background:var(--t-bg);color:var(--t-text);outline:none}
+.t-chat__input:focus{border-color:var(--t-gold);box-shadow:var(--t-shadow-focus)}
 .t-chat__send{width:38px;height:38px;border-radius:var(--t-radius-full);background:var(--t-gold);color:#fff;border:none;display:flex;align-items:center;justify-content:center;transition:background var(--t-dur) var(--t-ease)}
 .t-chat__send:hover{background:var(--t-gold-hover)}
+.t-chat__send:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
 .t-drawer-overlay{display:none;position:fixed;inset:0;background:var(--t-bg-overlay);z-index:300}
 .t-drawer-overlay[open]{display:block}
-.t-drawer{position:fixed;top:0;right:-400px;width:min(380px,90vw);height:100%;background:var(--t-bg);z-index:301;display:flex;flex-direction:column;transition:right var(--t-dur-slow) var(--t-ease)}
+.t-drawer{position:fixed;top:0;right:-400px;width:min(380px,90vw);height:100%;background:var(--t-bg);z-index:301;display:flex;flex-direction:column;transition:right var(--t-dur-layout) var(--t-ease)}
 .t-drawer[open]{right:0}
-.t-drawer__header{padding:var(--t-sp-5);border-bottom:1px solid var(--t-border);display:flex;justify-content:space-between;align-items:center}
-.t-drawer__header h3{font-family:var(--t-font-display);font-size:var(--t-text-lg);display:flex;align-items:center;gap:var(--t-sp-2)}
+.t-drawer__header{padding:var(--t-sp-4);border-bottom:1px solid var(--t-border);display:flex;justify-content:space-between;align-items:center}
+.t-drawer__header h3{font-family:var(--t-font-display);font-size:1.0625rem;display:flex;align-items:center;gap:var(--t-sp-2)}
 .t-drawer__close{background:none;border:none;color:var(--t-text-muted);padding:var(--t-sp-2);border-radius:var(--t-radius-sm);transition:background var(--t-dur) var(--t-ease)}
 .t-drawer__close:hover{background:var(--t-sand)}
-.t-drawer__body{flex:1;overflow-y:auto;padding:var(--t-sp-4) var(--t-sp-5)}
+.t-drawer__close:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-drawer__body{flex:1;overflow-y:auto;padding:var(--t-sp-4)}
 .t-cart-item{display:flex;gap:var(--t-sp-3);align-items:center;padding:var(--t-sp-3) 0;border-bottom:1px solid var(--t-border)}
 .t-cart-item__thumb{width:56px;height:56px;flex-shrink:0;background:var(--t-sand);border-radius:var(--t-radius-sm);display:flex;align-items:center;justify-content:center;color:var(--t-earth-light)}
-.t-cart-item__info{flex:1}.t-cart-item__name{font-weight:600;font-size:var(--t-text-base)}.t-cart-item__price{font-size:var(--t-text-sm);color:var(--t-earth);font-weight:600}
+.t-cart-item__info{flex:1}
+.t-cart-item__name{font-weight:600;font-size:.875rem}
+.t-cart-item__price{font-size:.8125rem;color:var(--t-earth);font-weight:600}
 .t-cart-item__qty{display:flex;align-items:center;gap:var(--t-sp-2);margin-top:var(--t-sp-2)}
-.t-qty-btn{width:28px;height:28px;border-radius:var(--t-radius-full);border:1.5px solid var(--t-border);background:var(--t-bg);color:var(--t-text);display:flex;align-items:center;justify-content:center;font-size:var(--t-text-base);transition:border-color var(--t-dur) var(--t-ease)}
+.t-qty-btn{width:28px;height:28px;border-radius:var(--t-radius-full);border:1.5px solid var(--t-border);background:var(--t-bg);color:var(--t-text);display:flex;align-items:center;justify-content:center;font-size:.875rem;transition:border-color var(--t-dur) var(--t-ease)}
 .t-qty-btn:hover{border-color:var(--t-gold)}
-.t-cart-item__qty-val{font-size:var(--t-text-sm);font-weight:600;min-width:20px;text-align:center;font-variant-numeric:tabular-nums}
-.t-drawer__footer{padding:var(--t-sp-5);border-top:1px solid var(--t-border)}
-.t-cart-total{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:var(--t-text-lg);margin-bottom:var(--t-sp-4)}
+.t-qty-btn:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-cart-item__qty-val{font-size:.8125rem;font-weight:600;min-width:20px;text-align:center;font-variant-numeric:tabular-nums}
+.t-drawer__footer{padding:var(--t-sp-4);border-top:1px solid var(--t-border)}
+.t-cart-total{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:1.0625rem;margin-bottom:var(--t-sp-4)}
 .t-cart-total__amount{color:var(--t-earth);font-family:var(--t-font-display);font-variant-numeric:tabular-nums}
-.t-checkout-btn{width:100%;padding:var(--t-sp-4);background:var(--t-gold);color:#fff;border:none;border-radius:var(--t-radius-sm);font-family:var(--t-font-body);font-size:var(--t-text-md);font-weight:600;transition:background var(--t-dur) var(--t-ease)}
+.t-checkout-btn{width:100%;padding:var(--t-sp-3);background:var(--t-gold);color:#fff;border:none;border-radius:var(--t-radius-sm);font-family:var(--t-font-body);font-size:.9375rem;font-weight:600;transition:background var(--t-dur) var(--t-ease)}
 .t-checkout-btn:hover{background:var(--t-gold-hover)}
-.t-cart-pay-note{text-align:center;margin-top:var(--t-sp-3);font-size:var(--t-text-xs);color:var(--t-text-muted)}
-@media(max-width:640px){.t-header-inner{flex-wrap:wrap;gap:var(--t-sp-3)}.t-search{max-width:none;order:10;flex-basis:100%}.t-hero{padding:var(--t-sp-10) var(--t-sp-4)}.t-hero__badges{gap:var(--t-sp-4)}.t-prod-grid{grid-template-columns:repeat(2,1fr);gap:var(--t-sp-3)}.t-chat{width:calc(100vw - 48px)}.t-pay-methods{gap:var(--t-sp-2)}.t-pay-chip{padding:var(--t-sp-2) var(--t-sp-3);font-size:var(--t-text-sm)}}
-/* === END apex-tamour-theme.css === */
+.t-checkout-btn:focus-visible{box-shadow:var(--t-shadow-focus);outline:none}
+.t-checkout-btn:active{transform:scale(.98)}
+.t-cart-pay-note{text-align:center;margin-top:var(--t-sp-3);font-size:.75rem;color:var(--t-text-muted)}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:640px){
+  .t-header-inner{flex-wrap:wrap;gap:var(--t-sp-3)}
+  .t-search{max-width:none;order:10;flex-basis:100%}
+  .t-hero{padding:var(--t-sp-16) var(--t-sp-4) var(--t-sp-10)}
+  .t-hero__badges{gap:var(--t-sp-4)}
+  .t-prod-grid{grid-template-columns:repeat(2,1fr);gap:var(--t-sp-3)}
+  .t-chat{width:calc(100vw - 48px)}
+  .t-pay-methods{gap:var(--t-sp-2)}
+  .t-pay-chip{padding:var(--t-sp-2) var(--t-sp-3);font-size:.8125rem}
+  .t-section{padding:var(--t-sp-10) 0}
+  .t-tagline{padding:var(--t-sp-16) var(--t-sp-4)}
+}
 </style>
 </head>
 <body>
-<!-- ═══════════════════════════════════════════════════════════
-     SVG ICON SPRITE (Hairline: clean line-art, stroke-only)
-     In APEX: upload as Shared Component > Static App Files
-     ═══════════════════════════════════════════════════════════ -->
+<!-- B10 Skip-to-content -->
+<a href="#main" class="t-sr-only t-skip">تخطي إلى المحتوى</a>
+
+<!-- SVG ICON SPRITE (Hairline) -->
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
   <symbol id="ico-palm" viewBox="0 0 24 24"><path d="M12 22V8M8 2c2 2 2 5 4 6M16 2c-2 2-2 5-4 6M5 5c2 1 5 2 7 3M19 5c-2 1-5 2-7 3"/></symbol>
   <symbol id="ico-box" viewBox="0 0 24 24"><path d="M21 8v13H3V8M1 3h22v5H1zM10 12h4"/></symbol>
@@ -194,55 +386,34 @@ img,svg{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}a
   <symbol id="ico-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h2M7 10h2M15 12h2M15 16h2"/></symbol>
 </svg>
 
-<!-- ═══════════════════════════════════════════════════════════
-     TOP BAR → APEX: Static Content Region (above header)
-     ═══════════════════════════════════════════════════════════ -->
+<!-- TOP BAR -->
 <div class="t-top-bar" role="banner">
   <svg class="t-icon t-icon--sm"><use href="#ico-truck"/></svg>
   <span data-i18n="topbar.shipping">شحن مجاني للطلبات فوق ٢٠٠ ر.س — توصيل سريع داخل المملكة</span>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════
-     HEADER → APEX: Navigation Bar (t-Header)
-     Page Items: P1_SEARCH
-     ═══════════════════════════════════════════════════════════ -->
-<header class="t-site-header" role="banner">
+<!-- FLOATING HEADER (B7) -->
+<header class="t-site-header" id="siteHeader" role="banner">
   <div class="t-header-inner">
     <a href="#" class="t-logo" aria-label="تمور الديرة">
       تمور الديرة
       <span class="t-logo-sub">TAMOUR AL-DIRA</span>
     </a>
-
     <div class="t-search" role="search">
       <label for="P1_SEARCH" class="t-sr-only">بحث في المنتجات</label>
-      <input type="search" id="P1_SEARCH" class="t-search__input"
-             placeholder="ابحث عن تمور، هدايا، عروض..."
-             data-action="filter"
-             data-endpoint="/ords/tamour/products/search"
-             autocomplete="off">
+      <input type="search" id="P1_SEARCH" class="t-search__input" placeholder="ابحث عن تمور، هدايا، عروض..." data-action="filter" data-endpoint="/ords/tamour/products/search" autocomplete="off">
       <svg class="t-icon t-search__icon" aria-hidden="true"><use href="#ico-search"/></svg>
     </div>
-
     <div class="t-header-actions">
-      <button class="t-header-btn" aria-label="حسابي">
-        <svg class="t-icon t-icon--md"><use href="#ico-user"/></svg>
-      </button>
-      <button class="t-header-btn" aria-label="المفضلة">
-        <svg class="t-icon t-icon--md"><use href="#ico-heart"/></svg>
-        <span class="t-badge-count" data-bind="wishlist.count" hidden>0</span>
-      </button>
-      <button class="t-cart-btn" id="cartToggle" aria-label="سلة المشتريات"
-              data-event="cart:open">
-        <svg class="t-icon"><use href="#ico-cart"/></svg>
-        <span data-bind="cart.count">0</span>
-      </button>
+      <button class="t-header-btn" aria-label="حسابي"><svg class="t-icon t-icon--md"><use href="#ico-user"/></svg></button>
+      <button class="t-header-btn" aria-label="المفضلة"><svg class="t-icon t-icon--md"><use href="#ico-heart"/></svg><span class="t-badge-count" data-bind="wishlist.count" hidden>0</span></button>
+      <button class="t-cart-btn" id="cartToggle" aria-label="سلة المشتريات" data-event="cart:open"><svg class="t-icon"><use href="#ico-cart"/></svg><span data-bind="cart.count">0</span></button>
     </div>
   </div>
 </header>
+<div class="t-header-spacer"></div>
 
-<!-- ═══════════════════════════════════════════════════════════
-     NAV → APEX: Navigation Menu (t-NavList)
-     ═══════════════════════════════════════════════════════════ -->
+<!-- NAV -->
 <nav class="t-site-nav" aria-label="التصنيفات الرئيسية">
   <div class="t-nav-inner">
     <a href="#" class="t-nav-link" aria-current="page" data-nav="home">الرئيسية</a>
@@ -254,17 +425,12 @@ img,svg{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}a
   </div>
 </nav>
 
-<!-- ═══════════════════════════════════════════════════════════
-     HERO → APEX: Hero Region
-     ═══════════════════════════════════════════════════════════ -->
+<!-- HERO (B5: text gradient, no background gradient) -->
 <section class="t-hero">
   <div class="t-hero__inner">
     <h1 class="t-hero__title" data-i18n="hero.title">أجود التمور السعودية<br>من قلب المملكة إلى بيتك</h1>
     <p class="t-hero__desc" data-i18n="hero.desc">تمور طبيعية بأعلى معايير الجودة — من مزارع القصيم والمدينة المنورة مباشرة إلى طاولتك</p>
-    <button class="t-hero__cta" data-event="browse:products">
-      تسوق الآن
-      <svg class="t-icon t-icon--sm"><use href="#ico-cart"/></svg>
-    </button>
+    <button class="t-hero__cta" data-event="browse:products">تسوق الآن <svg class="t-icon t-icon--sm"><use href="#ico-cart"/></svg></button>
     <div class="t-hero__badges">
       <span class="t-hero__badge"><svg class="t-icon t-icon--sm"><use href="#ico-award"/></svg> <span data-i18n="hero.badge1">جودة مضمونة</span></span>
       <span class="t-hero__badge"><svg class="t-icon t-icon--sm"><use href="#ico-truck"/></svg> <span data-i18n="hero.badge2">شحن سريع</span></span>
@@ -273,42 +439,76 @@ img,svg{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}a
   </div>
 </section>
 
-<main>
-<!-- ═══════════════════════════════════════════════════════════
-     CATEGORIES → APEX: Cards Region (Icon/Label layout)
-     SQL: SELECT CATEGORY_ID, NAME_AR, ICON_TOKEN, PRODUCT_COUNT
-          FROM V_CATEGORIES ORDER BY SORT_ORDER
-     ═══════════════════════════════════════════════════════════ -->
-<section class="t-categories">
+<main id="main">
+
+<!-- CATEGORIES -->
+<section class="t-section t-reveal">
   <div class="t-container">
     <h2 class="t-section-title" data-i18n="cat.title">تصفح حسب النوع</h2>
-    <div class="t-cat-grid" id="categoryGrid">
-      <!-- Rendered by APEX Cards region or JS from /ords/tamour/categories -->
-    </div>
+    <div class="t-cat-grid" id="categoryGrid"></div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     PRODUCTS → APEX: Cards Region (Media / Badge / Actions)
-     SQL: SELECT p.PRODUCT_ID, p.NAME_AR, p.PRICE_SAR,
-                 p.OLD_PRICE_SAR, p.INSTALLMENT_SAR,
-                 p.STOCK_QTY, p.BADGE_CODE, p.RATING, p.REVIEW_COUNT,
-                 p.SHORT_DESC_AR, p.IMAGE_URL
-          FROM V_PRODUCTS p ORDER BY p.IS_FEATURED DESC, p.CREATED_AT DESC
-     ═══════════════════════════════════════════════════════════ -->
-<section class="t-products">
+<!-- PRODUCTS -->
+<section class="t-section t-reveal">
   <div class="t-container">
     <h2 class="t-section-title" data-i18n="prod.title">منتجاتنا المميزة</h2>
-    <div class="t-prod-grid" id="productGrid">
-      <!-- Rendered by APEX Cards region or JS from /ords/tamour/products -->
+    <div class="t-prod-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- PROBLEM → SOLUTION (A2) -->
+<section class="t-section t-section--alt t-reveal">
+  <div class="t-container">
+    <h2 class="t-section-title t-section-center" style="text-align:center">لماذا تمور الديرة</h2>
+    <p class="t-section-subtitle t-section-center" style="text-align:center;margin-inline:auto">تمور المتاجر العادية تفقد طعمها في سلاسل التوزيع الطويلة. نحن نوصلها مباشرة من المزرعة.</p>
+    <div class="t-problem-grid">
+      <div class="t-problem-col">
+        <h3><svg class="t-icon" style="color:var(--t-badge-red)"><use href="#ico-x"/></svg> المشكلة</h3>
+        <ul class="t-problem-list t-problem-list--bad">
+          <li><svg class="t-icon"><use href="#ico-x"/></svg> تمور مخزنة لأشهر تفقد طراوتها وطعمها</li>
+          <li><svg class="t-icon"><use href="#ico-x"/></svg> مصدر غير واضح ولا ضمان على الجودة</li>
+          <li><svg class="t-icon"><use href="#ico-x"/></svg> تغليف عادي لا يليق بالهدايا والمناسبات</li>
+          <li><svg class="t-icon"><use href="#ico-x"/></svg> خيارات دفع محدودة وشحن بطيء</li>
+        </ul>
+      </div>
+      <div class="t-problem-col">
+        <h3><svg class="t-icon" style="color:var(--t-success)"><use href="#ico-check"/></svg> الحل مع تمور الديرة</h3>
+        <ul class="t-problem-list t-problem-list--good">
+          <li><svg class="t-icon"><use href="#ico-check"/></svg> تمور طازجة تصل من المزرعة خلال ٤٨ ساعة</li>
+          <li><svg class="t-icon"><use href="#ico-check"/></svg> مزارع مختارة في القصيم والمدينة بشهادة جودة</li>
+          <li><svg class="t-icon"><use href="#ico-check"/></svg> تغليف فاخر مصمم للهدايا والضيافة</li>
+          <li><svg class="t-icon"><use href="#ico-check"/></svg> مدى، آبل باي، تقسيط تابي، وشحن سريع</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     FEATURES STRIP → APEX: Static Content Region
-     ═══════════════════════════════════════════════════════════ -->
-<section class="t-features" aria-label="مميزات المتجر">
+<!-- HOW IT WORKS (A2 — 3 steps) -->
+<section class="t-section t-section-center t-reveal" style="text-align:center">
+  <div class="t-container">
+    <h2 class="t-section-title">كيف تطلب</h2>
+    <p class="t-section-subtitle" style="margin-inline:auto">ثلاث خطوات بسيطة وتصلك التمور لباب بيتك</p>
+    <div class="t-steps">
+      <div class="t-step">
+        <div class="t-step__title">اختر تمورك</div>
+        <p class="t-step__desc">تصفح تشكيلتنا واختر ما يناسبك — سكري، عجوة، مجدول، علب هدايا</p>
+      </div>
+      <div class="t-step">
+        <div class="t-step__title">ادفع بأمان</div>
+        <p class="t-step__desc">مدى، فيزا، آبل باي أو قسّط مع تابي وتمارا بدون فوائد</p>
+      </div>
+      <div class="t-step">
+        <div class="t-step__title">استلم بسرعة</div>
+        <p class="t-step__desc">شحن سريع داخل المملكة خلال ١-٣ أيام عمل مع تتبع مباشر</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES STRIP -->
+<section class="t-section t-section--alt t-reveal" aria-label="مميزات المتجر">
   <div class="t-container">
     <div class="t-features__grid">
       <div class="t-feat">
@@ -335,10 +535,8 @@ img,svg{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}a
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     PAYMENT METHODS → APEX: Static Content Region
-     ═══════════════════════════════════════════════════════════ -->
-<section class="t-payment">
+<!-- PAYMENT METHODS -->
+<section class="t-section t-section-center t-reveal" style="text-align:center">
   <div class="t-container">
     <h2 class="t-section-title" data-i18n="pay.title">طرق الدفع المتاحة</h2>
     <div class="t-pay-methods">
@@ -355,38 +553,63 @@ img,svg{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}a
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     TESTIMONIALS → APEX: Cards Region
-     ═══════════════════════════════════════════════════════════ -->
-<section class="t-testimonials">
+<!-- B11 TAGLINE REVEAL (mandatory) -->
+<section class="t-tagline" id="taglineSection">
+  <p class="t-tagline__text" id="taglineText" data-i18n="tagline">
+    من مزارع المملكة إلى طاولتك — تمور بطعم الأصالة وجودة لا تُنسى
+  </p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="t-section t-section--alt t-reveal">
   <div class="t-container">
     <h2 class="t-section-title" data-i18n="test.title">آراء عملائنا</h2>
-    <div class="t-test-grid" id="testimonialGrid">
-      <!-- Rendered by APEX Cards region or JS -->
+    <div class="t-test-grid" id="testimonialGrid"></div>
+  </div>
+</section>
+
+<!-- FAQ ACCORDION (A2 — 8 questions) -->
+<section class="t-section t-section-center t-reveal" style="text-align:center">
+  <div class="t-container">
+    <h2 class="t-section-title">الأسئلة الشائعة</h2>
+    <p class="t-section-subtitle" style="margin-inline:auto">كل ما تحتاج معرفته قبل الطلب</p>
+    <div class="t-faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- RISK REVERSAL / GUARANTEE (A2) -->
+<section class="t-section t-reveal">
+  <div class="t-container">
+    <div class="t-guarantee">
+      <svg class="t-icon t-icon--xl t-guarantee__icon"><use href="#ico-shield"/></svg>
+      <div class="t-guarantee__title">ضمان الرضا الكامل</div>
+      <p class="t-guarantee__desc">إذا لم تعجبك التمور لأي سبب، نسترجع المبلغ كاملاً خلال ٧ أيام بدون أي أسئلة. جودتنا مضمونة من المزرعة إلى بيتك.</p>
     </div>
   </div>
 </section>
+
+<!-- FINAL CTA (A2 — mirrors hero CTA) -->
+<section class="t-section t-section--alt t-reveal">
+  <div class="t-container t-final-cta">
+    <h2 class="t-final-cta__title">جرب أجود تمور المملكة اليوم</h2>
+    <p class="t-final-cta__desc">شحن مجاني للطلبات فوق ٢٠٠ ر.س — تقسيط بدون فوائد مع تابي</p>
+    <button class="t-hero__cta" data-event="browse:products">تسوق الآن <svg class="t-icon t-icon--sm"><use href="#ico-cart"/></svg></button>
+  </div>
+</section>
+
 </main>
 
-<!-- ═══════════════════════════════════════════════════════════
-     FOOTER → APEX: Footer Region
-     ═══════════════════════════════════════════════════════════ -->
+<!-- FOOTER -->
 <footer class="t-footer">
   <div class="t-footer__grid">
     <div>
       <h4 data-i18n="foot.about.title">تمور الديرة</h4>
       <p class="t-footer__about" data-i18n="foot.about.desc">متجر سعودي متخصص في تقديم أجود أنواع التمور من مزارع مختارة في المملكة العربية السعودية.</p>
-      <div class="t-footer__legal">
-        <svg class="t-icon t-icon--sm"><use href="#ico-shield"/></svg>
-        <span data-i18n="foot.cr">سجل تجاري: XXXXXXXXXX</span>
-      </div>
+      <div class="t-footer__legal"><svg class="t-icon t-icon--sm"><use href="#ico-shield"/></svg><span data-i18n="foot.cr">سجل تجاري: XXXXXXXXXX</span></div>
     </div>
     <div>
       <h4 data-i18n="foot.links.title">روابط سريعة</h4>
-      <a href="#">من نحن</a>
-      <a href="#">سياسة الاسترجاع</a>
-      <a href="#">الشروط والأحكام</a>
-      <a href="#">سياسة الخصوصية</a>
+      <a href="#">من نحن</a><a href="#">سياسة الاسترجاع</a><a href="#">الشروط والأحكام</a><a href="#">سياسة الخصوصية</a>
     </div>
     <div>
       <h4 data-i18n="foot.contact.title">تواصل معنا</h4>
@@ -396,7 +619,7 @@ img,svg{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}a
     </div>
     <div>
       <h4 data-i18n="foot.news.title">النشرة البريدية</h4>
-      <p style="font-size:var(--t-text-sm);opacity:.7;margin-bottom:var(--t-sp-3)" data-i18n="foot.news.desc">اشترك ليصلك كل جديد وعروضنا الحصرية</p>
+      <p style="font-size:.8125rem;opacity:.7;margin-bottom:var(--t-sp-3)" data-i18n="foot.news.desc">اشترك ليصلك كل جديد وعروضنا الحصرية</p>
       <div class="t-newsletter-row">
         <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني">
         <button type="button" data-event="newsletter:subscribe">اشتراك</button>
@@ -409,163 +632,103 @@ img,svg{display:block;max-width:100%}button{font-family:inherit;cursor:pointer}a
   </div>
 </footer>
 
-<!-- ═══════════════════════════════════════════════════════════
-     AI CHAT + WHATSAPP FABs → APEX: FAB / Badge + ORDS hook
-     ═══════════════════════════════════════════════════════════ -->
+<!-- AI CHAT + WHATSAPP FABs -->
 <div class="t-fab-stack">
-  <button class="t-fab t-fab--ai" id="chatToggle" aria-label="المساعد الذكي"
-          data-event="ai:toggle">
+  <button class="t-fab t-fab--ai" id="chatToggle" aria-label="المساعد الذكي" data-event="ai:toggle">
     <svg class="t-icon t-icon--md"><use href="#ico-bot"/></svg>
   </button>
-  <a href="https://wa.me/966500000000" target="_blank" rel="noopener"
-     class="t-fab t-fab--wa" aria-label="تواصل واتساب">
+  <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="t-fab t-fab--wa" aria-label="تواصل واتساب">
     <svg class="t-icon t-icon--md"><use href="#ico-whatsapp"/></svg>
   </a>
-
-  <!-- Chat widget → APEX: ORDS endpoint /ords/tamour/ai/chat -->
   <div class="t-chat" id="chatPanel" role="dialog" aria-label="المساعد الذكي">
-    <div class="t-chat__header">
-      <span class="t-chat__status-dot"></span>
-      <span data-i18n="chat.title">المساعد الذكي</span>
-    </div>
+    <div class="t-chat__header"><span class="t-chat__status-dot"></span><span data-i18n="chat.title">المساعد الذكي</span></div>
     <div class="t-chat__body" id="chatBody">
-      <div class="t-chat-msg t-chat-msg--bot">
-        <div class="t-chat-msg__bubble" data-i18n="chat.welcome">أهلاً بك! كيف أقدر أساعدك اليوم؟</div>
-      </div>
+      <div class="t-chat-msg t-chat-msg--bot"><div class="t-chat-msg__bubble" data-i18n="chat.welcome">أهلاً بك! كيف أقدر أساعدك اليوم؟</div></div>
     </div>
     <div class="t-chat__input-row">
-      <input type="text" class="t-chat__input" id="chatInput"
-             placeholder="اكتب رسالتك..." data-i18n-placeholder="chat.placeholder">
-      <button class="t-chat__send" id="chatSend" aria-label="إرسال" data-event="ai:send">
-        <svg class="t-icon t-icon--sm"><use href="#ico-send"/></svg>
-      </button>
+      <input type="text" class="t-chat__input" id="chatInput" placeholder="اكتب رسالتك..." data-i18n-placeholder="chat.placeholder">
+      <button class="t-chat__send" id="chatSend" aria-label="إرسال" data-event="ai:send"><svg class="t-icon t-icon--sm"><use href="#ico-send"/></svg></button>
     </div>
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════
-     CART DRAWER → APEX: Drawer / RDS + APEX_COLLECTION
-     Events: cart:add, cart:qty, cart:remove, checkout:init
-     ═══════════════════════════════════════════════════════════ -->
+<!-- CART DRAWER -->
 <div class="t-drawer-overlay" id="drawerOverlay" data-event="cart:close"></div>
 <aside class="t-drawer" id="cartDrawer" role="dialog" aria-label="سلة المشتريات">
   <div class="t-drawer__header">
     <h3><svg class="t-icon"><use href="#ico-cart"/></svg> سلة المشتريات</h3>
-    <button class="t-drawer__close" id="cartClose" aria-label="إغلاق"
-            data-event="cart:close">
-      <svg class="t-icon"><use href="#ico-x"/></svg>
-    </button>
+    <button class="t-drawer__close" id="cartClose" aria-label="إغلاق" data-event="cart:close"><svg class="t-icon"><use href="#ico-x"/></svg></button>
   </div>
-  <div class="t-drawer__body" id="cartBody">
-    <!-- Cart items rendered dynamically -->
-  </div>
+  <div class="t-drawer__body" id="cartBody"></div>
   <div class="t-drawer__footer">
-    <div class="t-cart-total">
-      <span data-i18n="cart.total">المجموع</span>
-      <span class="t-cart-total__amount" data-bind="cart.total">0 ر.س</span>
-    </div>
-    <button class="t-checkout-btn" data-event="checkout:init" data-i18n="cart.checkout">
-      إتمام الشراء
-    </button>
+    <div class="t-cart-total"><span data-i18n="cart.total">المجموع</span><span class="t-cart-total__amount" data-bind="cart.total">0 ر.س</span></div>
+    <button class="t-checkout-btn" data-event="checkout:init" data-i18n="cart.checkout">إتمام الشراء</button>
     <p class="t-cart-pay-note" data-i18n="cart.pay-note">مدى • فيزا • آبل باي • تابي</p>
   </div>
 </aside>
 
-<!-- ═══════════════════════════════════════════════════════════
-     APPLICATION SCRIPT
-     Data contracts, events, rendering — all replaceable by
-     APEX Dynamic Actions, Cards Region SQL, and PL/SQL packages.
-     ═══════════════════════════════════════════════════════════ -->
 <script>
-/* ── DATA CONTRACTS ──────────────────────────────────────────
-   These shapes match the APEX view/table columns.
-   In production, replace with ORDS REST endpoints or
-   APEX Server-Side Conditions / Cards Region SQL.           */
-
-const STORE_CONFIG = {
-  currency: 'ر.س',
-  bnplProviders: ['تابي', 'تمارا'],
-  bnplInstallments: 4,
-  freeShippingMin: 200,
-  locale: 'ar-SA'
-};
-
-const CATEGORIES = [
-  { CATEGORY_ID: 1, NAME_AR: 'تمور سكري',   ICON_TOKEN: 'palm',      PRODUCT_COUNT: 24 },
-  { CATEGORY_ID: 2, NAME_AR: 'تمور عجوة',   ICON_TOKEN: 'leaf',      PRODUCT_COUNT: 18 },
-  { CATEGORY_ID: 3, NAME_AR: 'تمور مجدول',  ICON_TOKEN: 'crown',     PRODUCT_COUNT: 15 },
-  { CATEGORY_ID: 4, NAME_AR: 'علب هدايا',    ICON_TOKEN: 'gift',      PRODUCT_COUNT: 32 },
-  { CATEGORY_ID: 5, NAME_AR: 'تمور بالشوكولا', ICON_TOKEN: 'chocolate', PRODUCT_COUNT: 20 },
-  { CATEGORY_ID: 6, NAME_AR: 'عروض خاصة',   ICON_TOKEN: 'flame',     PRODUCT_COUNT: 12 }
+/* ═══ DATA CONTRACTS ═══ */
+const STORE_CONFIG={currency:'ر.س',bnplProviders:['تابي','تمارا'],bnplInstallments:4,freeShippingMin:200,locale:'ar-SA'};
+const CATEGORIES=[
+  {CATEGORY_ID:1,NAME_AR:'تمور سكري',ICON_TOKEN:'palm',PRODUCT_COUNT:24},
+  {CATEGORY_ID:2,NAME_AR:'تمور عجوة',ICON_TOKEN:'leaf',PRODUCT_COUNT:18},
+  {CATEGORY_ID:3,NAME_AR:'تمور مجدول',ICON_TOKEN:'crown',PRODUCT_COUNT:15},
+  {CATEGORY_ID:4,NAME_AR:'علب هدايا',ICON_TOKEN:'gift',PRODUCT_COUNT:32},
+  {CATEGORY_ID:5,NAME_AR:'تمور بالشوكولا',ICON_TOKEN:'chocolate',PRODUCT_COUNT:20},
+  {CATEGORY_ID:6,NAME_AR:'عروض خاصة',ICON_TOKEN:'flame',PRODUCT_COUNT:12}
+];
+const PRODUCTS=[
+  {PRODUCT_ID:'SKU-001',NAME_AR:'تمر سكري فاخر',SHORT_DESC_AR:'تمور سكري طازجة من مزارع القصيم — طعم لا يُقاوم',PRICE_SAR:89,OLD_PRICE_SAR:null,INSTALLMENT_SAR:22.25,STOCK_QTY:150,BADGE_CODE:'hot',RATING:4.9,REVIEW_COUNT:234,ICON_TOKEN:'palm'},
+  {PRODUCT_ID:'SKU-002',NAME_AR:'تمر عجوة المدينة',SHORT_DESC_AR:'عجوة المدينة المنورة الأصلية — غنية بالمعادن',PRICE_SAR:120,OLD_PRICE_SAR:null,INSTALLMENT_SAR:30,STOCK_QTY:80,BADGE_CODE:'new',RATING:4.8,REVIEW_COUNT:189,ICON_TOKEN:'leaf'},
+  {PRODUCT_ID:'SKU-003',NAME_AR:'تمر مجدول كبير',SHORT_DESC_AR:'مجدول فاخر ممتلئ — مثالي للضيافة والهدايا',PRICE_SAR:95,OLD_PRICE_SAR:110,INSTALLMENT_SAR:23.75,STOCK_QTY:200,BADGE_CODE:'sale',RATING:4.7,REVIEW_COUNT:156,ICON_TOKEN:'crown'},
+  {PRODUCT_ID:'SKU-004',NAME_AR:'علبة هدايا فاخرة',SHORT_DESC_AR:'تشكيلة مختارة في علبة خشبية فاخرة',PRICE_SAR:199,OLD_PRICE_SAR:null,INSTALLMENT_SAR:49.75,STOCK_QTY:45,BADGE_CODE:null,RATING:5.0,REVIEW_COUNT:98,ICON_TOKEN:'gift'},
+  {PRODUCT_ID:'SKU-005',NAME_AR:'تمر بالشوكولاتة',SHORT_DESC_AR:'تمور محشية لوز ومغطاة بشوكولاتة بلجيكية',PRICE_SAR:75,OLD_PRICE_SAR:null,INSTALLMENT_SAR:18.75,STOCK_QTY:120,BADGE_CODE:'hot',RATING:4.6,REVIEW_COUNT:312,ICON_TOKEN:'chocolate'},
+  {PRODUCT_ID:'SKU-006',NAME_AR:'تمر خلاص الأحساء',SHORT_DESC_AR:'خلاص الأحساء — ذهبي اللون وطعم العسل',PRICE_SAR:85,OLD_PRICE_SAR:null,INSTALLMENT_SAR:21.25,STOCK_QTY:95,BADGE_CODE:null,RATING:4.8,REVIEW_COUNT:143,ICON_TOKEN:'honey'},
+  {PRODUCT_ID:'SKU-007',NAME_AR:'عسل سدر مع تمر',SHORT_DESC_AR:'تشكيلة تمور فاخرة مع عسل سدر يمني أصلي',PRICE_SAR:165,OLD_PRICE_SAR:185,INSTALLMENT_SAR:41.25,STOCK_QTY:60,BADGE_CODE:'sale',RATING:4.9,REVIEW_COUNT:87,ICON_TOKEN:'honey'},
+  {PRODUCT_ID:'SKU-008',NAME_AR:'باكج المناسبات',SHORT_DESC_AR:'علبة كبيرة ٢ كيلو — مثالية للمناسبات والأعياد',PRICE_SAR:249,OLD_PRICE_SAR:null,INSTALLMENT_SAR:62.25,STOCK_QTY:35,BADGE_CODE:'new',RATING:4.7,REVIEW_COUNT:64,ICON_TOKEN:'box'}
+];
+const TESTIMONIALS=[
+  {name:'فهد العتيبي',city:'الرياض',stars:5,text:'أفضل تمور سكري تذوقتها — طازجة وطعمها لا يُقارن. التوصيل كان سريع والتغليف ممتاز.'},
+  {name:'نورة الشمري',city:'جدة',stars:5,text:'طلبت علبة هدايا لأهلي وانبهروا بالجودة والتغليف الفاخر. أصبحت عميلة دائمة!'},
+  {name:'عبدالرحمن المالكي',city:'الدمام',stars:5,text:'خدمة عملاء ممتازة وتمور عجوة أصلية. التقسيط عبر تابي سهّل عليّ كثير.'}
+];
+const FAQ_DATA=[
+  {q:'من أين مصدر التمور؟',a:'جميع تمورنا من مزارع مختارة في القصيم والمدينة المنورة والأحساء، ونتعامل مباشرة مع المزارعين لضمان أعلى جودة.'},
+  {q:'كم تستغرق مدة التوصيل؟',a:'الشحن داخل المملكة يستغرق من يوم إلى ٣ أيام عمل. الطلبات قبل الظهر تُشحن في نفس اليوم.'},
+  {q:'هل يمكنني الدفع بالتقسيط؟',a:'نعم، نوفر التقسيط عبر تابي وتمارا على ٤ دفعات بدون فوائد أو رسوم إضافية.'},
+  {q:'ما هي طرق الدفع المتاحة؟',a:'نقبل مدى، فيزا، ماستركارد، آبل باي، STC Pay، والتحويل البنكي.'},
+  {q:'هل الشحن مجاني؟',a:'نعم، الشحن مجاني لجميع الطلبات التي تزيد عن ٢٠٠ ر.س داخل المملكة.'},
+  {q:'هل يمكنني إرجاع المنتج؟',a:'نعم، نوفر استرجاع مجاني خلال ٧ أيام من الاستلام إذا لم تكن راضياً عن المنتج.'},
+  {q:'هل تقدمون خدمة تغليف هدايا؟',a:'نعم، لدينا علب هدايا فاخرة بتغليف مميز، ويمكنك إضافة بطاقة إهداء مع رسالتك الخاصة.'},
+  {q:'هل الأسعار شاملة الضريبة؟',a:'نعم، جميع الأسعار المعروضة شاملة ضريبة القيمة المضافة ١٥٪.'}
 ];
 
-const PRODUCTS = [
-  { PRODUCT_ID: 'SKU-001', NAME_AR: 'تمر سكري فاخر',     SHORT_DESC_AR: 'تمور سكري طازجة من مزارع القصيم — طعم لا يُقاوم', PRICE_SAR: 89, OLD_PRICE_SAR: null, INSTALLMENT_SAR: 22.25, STOCK_QTY: 150, BADGE_CODE: 'hot',  RATING: 4.9, REVIEW_COUNT: 234, ICON_TOKEN: 'palm'  },
-  { PRODUCT_ID: 'SKU-002', NAME_AR: 'تمر عجوة المدينة',   SHORT_DESC_AR: 'عجوة المدينة المنورة الأصلية — غنية بالمعادن',    PRICE_SAR: 120, OLD_PRICE_SAR: null, INSTALLMENT_SAR: 30,    STOCK_QTY: 80,  BADGE_CODE: 'new',  RATING: 4.8, REVIEW_COUNT: 189, ICON_TOKEN: 'leaf'  },
-  { PRODUCT_ID: 'SKU-003', NAME_AR: 'تمر مجدول كبير',     SHORT_DESC_AR: 'مجدول فاخر ممتلئ — مثالي للضيافة والهدايا',      PRICE_SAR: 95,  OLD_PRICE_SAR: 110,  INSTALLMENT_SAR: 23.75, STOCK_QTY: 200, BADGE_CODE: 'sale', RATING: 4.7, REVIEW_COUNT: 156, ICON_TOKEN: 'crown' },
-  { PRODUCT_ID: 'SKU-004', NAME_AR: 'علبة هدايا فاخرة',   SHORT_DESC_AR: 'تشكيلة مختارة في علبة خشبية فاخرة',              PRICE_SAR: 199, OLD_PRICE_SAR: null, INSTALLMENT_SAR: 49.75, STOCK_QTY: 45,  BADGE_CODE: null,   RATING: 5.0, REVIEW_COUNT: 98,  ICON_TOKEN: 'gift'  },
-  { PRODUCT_ID: 'SKU-005', NAME_AR: 'تمر بالشوكولاتة',    SHORT_DESC_AR: 'تمور محشية لوز ومغطاة بشوكولاتة بلجيكية',        PRICE_SAR: 75,  OLD_PRICE_SAR: null, INSTALLMENT_SAR: 18.75, STOCK_QTY: 120, BADGE_CODE: 'hot',  RATING: 4.6, REVIEW_COUNT: 312, ICON_TOKEN: 'chocolate'},
-  { PRODUCT_ID: 'SKU-006', NAME_AR: 'تمر خلاص الأحساء',   SHORT_DESC_AR: 'خلاص الأحساء — ذهبي اللون وطعم العسل',            PRICE_SAR: 85,  OLD_PRICE_SAR: null, INSTALLMENT_SAR: 21.25, STOCK_QTY: 95,  BADGE_CODE: null,   RATING: 4.8, REVIEW_COUNT: 143, ICON_TOKEN: 'honey' },
-  { PRODUCT_ID: 'SKU-007', NAME_AR: 'عسل سدر مع تمر',    SHORT_DESC_AR: 'تشكيلة تمور فاخرة مع عسل سدر يمني أصلي',         PRICE_SAR: 165, OLD_PRICE_SAR: 185,  INSTALLMENT_SAR: 41.25, STOCK_QTY: 60,  BADGE_CODE: 'sale', RATING: 4.9, REVIEW_COUNT: 87,  ICON_TOKEN: 'honey' },
-  { PRODUCT_ID: 'SKU-008', NAME_AR: 'باكج المناسبات',     SHORT_DESC_AR: 'علبة كبيرة ٢ كيلو — مثالية للمناسبات والأعياد',  PRICE_SAR: 249, OLD_PRICE_SAR: null, INSTALLMENT_SAR: 62.25, STOCK_QTY: 35,  BADGE_CODE: 'new',  RATING: 4.7, REVIEW_COUNT: 64,  ICON_TOKEN: 'box'   }
-];
+/* ═══ RENDERING ═══ */
+function renderStars(r){const f=Math.floor(r);return'<span class="t-stars">'+'★'.repeat(f)+(r%1>=.5?'★':'')+'</span>'}
 
-const TESTIMONIALS = [
-  { name: 'فهد العتيبي',      city: 'الرياض',         stars: 5, text: 'أفضل تمور سكري تذوقتها — طازجة وطعمها لا يُقارن. التوصيل كان سريع والتغليف ممتاز.' },
-  { name: 'نورة الشمري',      city: 'جدة',            stars: 5, text: 'طلبت علبة هدايا لأهلي وانبهروا بالجودة والتغليف الفاخر. أصبحت عميلة دائمة!' },
-  { name: 'عبدالرحمن المالكي', city: 'الدمام',         stars: 5, text: 'خدمة عملاء ممتازة وتمور عجوة أصلية. التقسيط عبر تابي سهّل عليّ كثير.' }
-];
-
-/* ── RENDERING ───────────────────────────────────────────── */
-
-function renderStars(rating) {
-  const full = Math.floor(rating);
-  return '<span class="t-stars">' + '★'.repeat(full) + (rating % 1 >= 0.5 ? '★' : '') + '</span>';
-}
-
-function renderCategories() {
-  const grid = document.getElementById('categoryGrid');
-  grid.innerHTML = CATEGORIES.map(c => `
+function renderCategories(){
+  document.getElementById('categoryGrid').innerHTML=CATEGORIES.map(c=>`
     <a href="#" class="t-cat-card" data-category-id="${c.CATEGORY_ID}">
-      <div class="t-cat-card__icon">
-        <svg class="t-icon t-icon--md"><use href="#ico-${c.ICON_TOKEN}"/></svg>
-      </div>
+      <div class="t-cat-card__icon"><svg class="t-icon t-icon--md"><use href="#ico-${c.ICON_TOKEN}"/></svg></div>
       <div class="t-cat-card__name">${c.NAME_AR}</div>
       <div class="t-cat-card__count">${c.PRODUCT_COUNT} منتج</div>
-    </a>
-  `).join('');
+    </a>`).join('');
 }
 
-function renderProducts() {
-  const grid = document.getElementById('productGrid');
-  grid.innerHTML = PRODUCTS.map(p => {
-    const badgeHTML = p.BADGE_CODE
-      ? `<span class="t-pill t-pill--${p.BADGE_CODE}">${{hot:'الأكثر مبيعاً',new:'جديد',sale:'تخفيض'}[p.BADGE_CODE]}</span>`
-      : '';
-    const oldPriceHTML = p.OLD_PRICE_SAR
-      ? `<span class="t-price__old">${p.OLD_PRICE_SAR} ${STORE_CONFIG.currency}</span>`
-      : '';
-
-    return `
-    <article class="t-prod-card" data-product-id="${p.PRODUCT_ID}"
-             data-price="${p.PRICE_SAR}" data-name="${p.NAME_AR}"
-             data-stock="${p.STOCK_QTY}">
-      <div class="t-prod-card__media">
-        <svg class="t-icon t-icon--xl"><use href="#ico-${p.ICON_TOKEN}"/></svg>
-        ${badgeHTML}
-      </div>
+function renderProducts(){
+  document.getElementById('productGrid').innerHTML=PRODUCTS.map(p=>{
+    const badge=p.BADGE_CODE?`<span class="t-pill t-pill--${p.BADGE_CODE}">${{hot:'الأكثر مبيعاً',new:'جديد',sale:'تخفيض'}[p.BADGE_CODE]}</span>`:'';
+    const old=p.OLD_PRICE_SAR?`<span class="t-price__old">${p.OLD_PRICE_SAR} ${STORE_CONFIG.currency}</span>`:'';
+    return`<article class="t-prod-card" data-product-id="${p.PRODUCT_ID}" data-price="${p.PRICE_SAR}" data-name="${p.NAME_AR}" data-stock="${p.STOCK_QTY}">
+      <div class="t-prod-card__media"><svg class="t-icon t-icon--xl"><use href="#ico-${p.ICON_TOKEN}"/></svg>${badge}</div>
       <div class="t-prod-card__body">
-        <div class="t-prod-card__rating">
-          ${renderStars(p.RATING)} <span>${p.RATING} (${p.REVIEW_COUNT})</span>
-        </div>
+        <div class="t-prod-card__rating">${renderStars(p.RATING)} <span>${p.RATING} (${p.REVIEW_COUNT})</span></div>
         <h3 class="t-prod-card__name">${p.NAME_AR}</h3>
         <p class="t-prod-card__desc">${p.SHORT_DESC_AR}</p>
         <div class="t-prod-card__price-row">
-          <div class="t-price">${oldPriceHTML}${p.PRICE_SAR} <span class="t-price__currency">${STORE_CONFIG.currency}</span></div>
-          <button class="t-add-btn" aria-label="أضف للسلة"
-                  data-event="cart:add" data-product-id="${p.PRODUCT_ID}">
-            <svg class="t-icon t-icon--sm"><use href="#ico-plus"/></svg>
-          </button>
+          <div class="t-price">${old}${p.PRICE_SAR} <span class="t-price__currency">${STORE_CONFIG.currency}</span></div>
+          <button class="t-add-btn" aria-label="أضف للسلة" data-event="cart:add" data-product-id="${p.PRODUCT_ID}"><svg class="t-icon t-icon--sm"><use href="#ico-plus"/></svg></button>
         </div>
         <p class="t-prod-card__bnpl">أو <strong>${p.INSTALLMENT_SAR} ${STORE_CONFIG.currency}/شهر</strong> مع تابي</p>
       </div>
@@ -573,149 +736,153 @@ function renderProducts() {
   }).join('');
 }
 
-function renderTestimonials() {
-  const grid = document.getElementById('testimonialGrid');
-  grid.innerHTML = TESTIMONIALS.map(t => `
+function renderTestimonials(){
+  document.getElementById('testimonialGrid').innerHTML=TESTIMONIALS.map(t=>`
     <div class="t-test-card">
       <div class="t-test-card__stars">${'★'.repeat(t.stars)}</div>
       <p class="t-test-card__text">"${t.text}"</p>
       <div class="t-test-card__author">${t.name}</div>
       <div class="t-test-card__loc">${t.city}</div>
-    </div>
-  `).join('');
+    </div>`).join('');
 }
 
-/* ── CART STATE ───────────────────────────────────────────── */
-/* In APEX: replace with APEX_COLLECTION or session state */
-
-const cart = { items: [] };
-
-function emitEvent(name, detail) {
-  document.dispatchEvent(new CustomEvent(name, { detail }));
+function renderFAQ(){
+  document.getElementById('faqList').innerHTML=FAQ_DATA.map((f,i)=>`
+    <div class="t-faq" id="faq-${i}">
+      <button class="t-faq__q" aria-expanded="false" aria-controls="faq-a-${i}" onclick="toggleFaq(this)">
+        <span>${f.q}</span>
+        <svg class="t-faq__icon" aria-hidden="true"><use href="#ico-plus"/></svg>
+      </button>
+      <div class="t-faq__a" id="faq-a-${i}" role="region">${f.a}</div>
+    </div>`).join('');
 }
 
-function addToCart(productId) {
-  const product = PRODUCTS.find(p => p.PRODUCT_ID === productId);
-  if (!product) return;
-  const existing = cart.items.find(i => i.PRODUCT_ID === productId);
-  if (existing) { existing.qty++; }
-  else { cart.items.push({ ...product, qty: 1 }); }
-  emitEvent('cart:add', { productId, cart });
-  updateCartUI();
+function toggleFaq(btn){
+  const faq=btn.closest('.t-faq');
+  const open=faq.hasAttribute('open');
+  if(open){faq.removeAttribute('open');btn.setAttribute('aria-expanded','false')}
+  else{faq.setAttribute('open','');btn.setAttribute('aria-expanded','true')}
+}
 
-  // Visual feedback on button
-  const btn = document.querySelector(`[data-product-id="${productId}"].t-add-btn`);
-  if (btn) {
-    btn.setAttribute('data-added', '');
-    btn.innerHTML = '<svg class="t-icon t-icon--sm"><use href="#ico-check"/></svg>';
-    setTimeout(() => {
-      btn.removeAttribute('data-added');
-      btn.innerHTML = '<svg class="t-icon t-icon--sm"><use href="#ico-plus"/></svg>';
-    }, 1200);
+/* ═══ B11 TAGLINE REVEAL — word-by-word on scroll ═══ */
+function initTagline(){
+  const el=document.getElementById('taglineText');
+  if(!el)return;
+  const text=el.textContent.trim();
+  el.innerHTML=text.split(/\s+/).map(w=>`<span class="t-tagline__word">${w}</span>`).join(' ');
+  const words=el.querySelectorAll('.t-tagline__word');
+  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+    words.forEach(w=>w.classList.add('is-active'));return;
   }
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('is-active');obs.unobserve(entry.target)}
+    });
+  },{threshold:0.5,rootMargin:'0px 0px -10% 0px'});
+  words.forEach(w=>obs.observe(w));
 }
 
-function updateCartUI() {
-  const countEls = document.querySelectorAll('[data-bind="cart.count"]');
-  const totalItems = cart.items.reduce((s, i) => s + i.qty, 0);
-  countEls.forEach(el => el.textContent = totalItems);
+/* ═══ B7 SCROLL REVEALS ═══ */
+function initReveals(){
+  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+    document.querySelectorAll('.t-reveal').forEach(el=>{el.classList.add('is-visible')});return;
+  }
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('is-visible');obs.unobserve(entry.target)}
+    });
+  },{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.t-reveal').forEach(el=>obs.observe(el));
+}
 
-  const totalSAR = cart.items.reduce((s, i) => s + i.PRICE_SAR * i.qty, 0);
-  const totalEl = document.querySelector('[data-bind="cart.total"]');
-  if (totalEl) totalEl.textContent = totalSAR + ' ' + STORE_CONFIG.currency;
+/* ═══ B7 FLOATING NAV — hide on scroll down, show on scroll up ═══ */
+function initFloatingNav(){
+  const header=document.getElementById('siteHeader');
+  let lastY=0;
+  window.addEventListener('scroll',()=>{
+    const y=window.scrollY;
+    if(y>120&&y>lastY){header.classList.add('is-hidden')}
+    else{header.classList.remove('is-hidden')}
+    lastY=y;
+  },{passive:true});
+}
 
-  const body = document.getElementById('cartBody');
-  body.innerHTML = cart.items.length === 0
-    ? '<p style="text-align:center;color:var(--t-text-muted);padding:var(--t-sp-10)">السلة فارغة</p>'
-    : cart.items.map(item => `
-      <div class="t-cart-item" data-product-id="${item.PRODUCT_ID}">
-        <div class="t-cart-item__thumb">
-          <svg class="t-icon"><use href="#ico-${item.ICON_TOKEN}"/></svg>
-        </div>
-        <div class="t-cart-item__info">
-          <div class="t-cart-item__name">${item.NAME_AR}</div>
-          <div class="t-cart-item__price">${item.PRICE_SAR * item.qty} ${STORE_CONFIG.currency}</div>
-          <div class="t-cart-item__qty">
-            <button class="t-qty-btn" data-event="cart:qty" data-delta="-1" data-id="${item.PRODUCT_ID}">−</button>
-            <span class="t-cart-item__qty-val">${item.qty}</span>
-            <button class="t-qty-btn" data-event="cart:qty" data-delta="1" data-id="${item.PRODUCT_ID}">+</button>
-          </div>
+/* ═══ CART STATE ═══ */
+const cart={items:[]};
+function emitEvent(n,d){document.dispatchEvent(new CustomEvent(n,{detail:d}))}
+function addToCart(id){
+  const p=PRODUCTS.find(x=>x.PRODUCT_ID===id);if(!p)return;
+  const ex=cart.items.find(i=>i.PRODUCT_ID===id);
+  if(ex)ex.qty++;else cart.items.push({...p,qty:1});
+  emitEvent('cart:add',{productId:id,cart});updateCartUI();
+  const btn=document.querySelector(`[data-product-id="${id}"].t-add-btn`);
+  if(btn){btn.setAttribute('data-added','');btn.innerHTML='<svg class="t-icon t-icon--sm"><use href="#ico-check"/></svg>';
+    setTimeout(()=>{btn.removeAttribute('data-added');btn.innerHTML='<svg class="t-icon t-icon--sm"><use href="#ico-plus"/></svg>'},1200)}
+}
+function updateCartUI(){
+  const c=document.querySelectorAll('[data-bind="cart.count"]');
+  const tot=cart.items.reduce((s,i)=>s+i.qty,0);c.forEach(el=>el.textContent=tot);
+  const tSAR=cart.items.reduce((s,i)=>s+i.PRICE_SAR*i.qty,0);
+  const tEl=document.querySelector('[data-bind="cart.total"]');if(tEl)tEl.textContent=tSAR+' '+STORE_CONFIG.currency;
+  const body=document.getElementById('cartBody');
+  body.innerHTML=cart.items.length===0
+    ?'<p style="text-align:center;color:var(--t-text-muted);padding:var(--t-sp-10)">السلة فارغة</p>'
+    :cart.items.map(item=>`<div class="t-cart-item" data-product-id="${item.PRODUCT_ID}">
+      <div class="t-cart-item__thumb"><svg class="t-icon"><use href="#ico-${item.ICON_TOKEN}"/></svg></div>
+      <div class="t-cart-item__info">
+        <div class="t-cart-item__name">${item.NAME_AR}</div>
+        <div class="t-cart-item__price">${item.PRICE_SAR*item.qty} ${STORE_CONFIG.currency}</div>
+        <div class="t-cart-item__qty">
+          <button class="t-qty-btn" data-event="cart:qty" data-delta="-1" data-id="${item.PRODUCT_ID}">−</button>
+          <span class="t-cart-item__qty-val">${item.qty}</span>
+          <button class="t-qty-btn" data-event="cart:qty" data-delta="1" data-id="${item.PRODUCT_ID}">+</button>
         </div>
       </div>
-    `).join('');
+    </div>`).join('');
 }
 
-/* ── EVENT DELEGATION ────────────────────────────────────── */
-/* Maps to APEX Dynamic Actions on data-event attributes     */
-
-document.addEventListener('click', e => {
-  const btn = e.target.closest('[data-event]');
-  if (!btn) return;
-  const evt = btn.dataset.event;
-
-  if (evt === 'cart:add') {
-    addToCart(btn.dataset.productId);
-    openDrawer();
+/* ═══ EVENT DELEGATION ═══ */
+document.addEventListener('click',e=>{
+  const btn=e.target.closest('[data-event]');if(!btn)return;
+  const evt=btn.dataset.event;
+  if(evt==='cart:add'){addToCart(btn.dataset.productId);openDrawer()}
+  else if(evt==='cart:qty'){
+    const id=btn.dataset.id,delta=parseInt(btn.dataset.delta);
+    const item=cart.items.find(i=>i.PRODUCT_ID===id);
+    if(item){item.qty+=delta;if(item.qty<=0)cart.items=cart.items.filter(i=>i.PRODUCT_ID!==id);updateCartUI()}
   }
-  else if (evt === 'cart:qty') {
-    const id = btn.dataset.id;
-    const delta = parseInt(btn.dataset.delta);
-    const item = cart.items.find(i => i.PRODUCT_ID === id);
-    if (item) {
-      item.qty += delta;
-      if (item.qty <= 0) cart.items = cart.items.filter(i => i.PRODUCT_ID !== id);
-      emitEvent('cart:qty', { productId: id, qty: item?.qty || 0 });
-      updateCartUI();
-    }
-  }
-  else if (evt === 'cart:open')  openDrawer();
-  else if (evt === 'cart:close') closeDrawer();
-  else if (evt === 'ai:toggle') toggleChat();
-  else if (evt === 'ai:send')   sendChatMsg();
-  else if (evt === 'checkout:init') emitEvent('checkout:init', { cart });
+  else if(evt==='cart:open')openDrawer();
+  else if(evt==='cart:close')closeDrawer();
+  else if(evt==='ai:toggle')toggleChat();
+  else if(evt==='ai:send')sendChatMsg();
+  else if(evt==='checkout:init')emitEvent('checkout:init',{cart});
 });
 
-/* ── DRAWER ──────────────────────────────────────────────── */
-function openDrawer()  { document.getElementById('cartDrawer').setAttribute('open',''); document.getElementById('drawerOverlay').setAttribute('open',''); }
-function closeDrawer() { document.getElementById('cartDrawer').removeAttribute('open'); document.getElementById('drawerOverlay').removeAttribute('open'); }
+/* ═══ DRAWER ═══ */
+function openDrawer(){document.getElementById('cartDrawer').setAttribute('open','');document.getElementById('drawerOverlay').setAttribute('open','')}
+function closeDrawer(){document.getElementById('cartDrawer').removeAttribute('open');document.getElementById('drawerOverlay').removeAttribute('open')}
 
-/* ── CHAT (demo — replace with ORDS endpoint) ────────────── */
-function toggleChat() {
-  const p = document.getElementById('chatPanel');
-  p.hasAttribute('open') ? p.removeAttribute('open') : p.setAttribute('open','');
+/* ═══ CHAT (demo) ═══ */
+function toggleChat(){const p=document.getElementById('chatPanel');p.hasAttribute('open')?p.removeAttribute('open'):p.setAttribute('open','')}
+const DEMO_RESPONSES=['أهلاً! نعم لدينا تمور سكري فاخرة من القصيم — جربها وما راح تندم!','نوفر شحن مجاني للطلبات فوق ٢٠٠ ريال داخل المملكة.','تقدر تقسّط مع تابي أو تمارا على ٤ دفعات بدون فوائد.','أنصحك بعلبة الهدايا الفاخرة — اختيار مميز للمناسبات!'];
+let demoIdx=0;
+function sendChatMsg(){
+  const input=document.getElementById('chatInput'),text=input.value.trim();if(!text)return;
+  const body=document.getElementById('chatBody');
+  body.innerHTML+=`<div class="t-chat-msg t-chat-msg--user"><div class="t-chat-msg__bubble">${text}</div></div>`;input.value='';
+  setTimeout(()=>{body.innerHTML+=`<div class="t-chat-msg t-chat-msg--bot"><div class="t-chat-msg__bubble">${DEMO_RESPONSES[demoIdx%DEMO_RESPONSES.length]}</div></div>`;demoIdx++;body.scrollTop=body.scrollHeight},600);
 }
+document.getElementById('chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendChatMsg()});
 
-const DEMO_RESPONSES = [
-  'أهلاً! نعم لدينا تمور سكري فاخرة من القصيم — جربها وما راح تندم!',
-  'نوفر شحن مجاني للطلبات فوق ٢٠٠ ريال داخل المملكة.',
-  'تقدر تقسّط مع تابي أو تمارا على ٤ دفعات بدون فوائد.',
-  'أنصحك بعلبة الهدايا الفاخرة — اختيار مميز للمناسبات!'
-];
-let demoIdx = 0;
-
-function sendChatMsg() {
-  const input = document.getElementById('chatInput');
-  const text = input.value.trim();
-  if (!text) return;
-  const body = document.getElementById('chatBody');
-  body.innerHTML += `<div class="t-chat-msg t-chat-msg--user"><div class="t-chat-msg__bubble">${text}</div></div>`;
-  input.value = '';
-  setTimeout(() => {
-    body.innerHTML += `<div class="t-chat-msg t-chat-msg--bot"><div class="t-chat-msg__bubble">${DEMO_RESPONSES[demoIdx % DEMO_RESPONSES.length]}</div></div>`;
-    demoIdx++;
-    body.scrollTop = body.scrollHeight;
-  }, 600);
-}
-
-document.getElementById('chatInput').addEventListener('keydown', e => {
-  if (e.key === 'Enter') sendChatMsg();
-});
-
-/* ── INIT ────────────────────────────────────────────────── */
+/* ═══ INIT ═══ */
 renderCategories();
 renderProducts();
 renderTestimonials();
+renderFAQ();
 updateCartUI();
+initTagline();
+initReveals();
+initFloatingNav();
 </script>
 </body>
 </html>
